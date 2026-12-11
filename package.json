@@ -8,8 +8,10 @@
     "start": "node src/index.js",
     "check": "node src/index.js",
     "check:headed": "HEADLESS=false node src/index.js",
+    "test": "node --test test/*.test.js",
     "slack:test": "node src/slack-test.js",
-    "alert:test-once": "node src/trigger-test-alert.js"
+    "alert:test-once": "node src/trigger-test-alert.js",
+    "export:cookie-banners": "node scripts/export-cookie-banners.js"
   },
   "engines": {
     "node": ">=20"

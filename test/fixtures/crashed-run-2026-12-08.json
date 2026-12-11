@@ -1,0 +1,2112 @@
+{
+  "generatedAt": "2026-12-08T10:27:36.652Z",
+  "results": [
+    {
+      "name": "BII",
+      "url": "https://www.bii.co.uk/en/",
+      "finalUrl": "https://www.bii.co.uk/en/",
+      "title": "Development Finance Institution - British International Investment",
+      "mainStatus": 200,
+      "blocked": false,
+      "cookieBanner": {
+        "status": "shown",
+        "selectors": [
+          ".moove-gdpr-button-holder .moove-gdpr-infobar-allow-all"
+        ],
+        "selector": ".moove-gdpr-button-holder .moove-gdpr-infobar-allow-all",
+        "accepted": true,
+        "acceptMethod": "click"
+      },
+      "startedAt": "2026-12-08T10:25:28.928Z",
+      "finishedAt": "2026-12-08T10:25:47.149Z",
+      "navigationStatus": "ok",
+      "consoleMessages": [],
+      "pageErrors": [],
+      "failedRequests": [
+        {
+          "url": "https://www.google.com/recaptcha/api2/clr?k=6LdfpUwbAAAAAByGxkeotOcimlncEcJsQLlKQpSf",
+          "method": "POST",
+          "failureText": "net::ERR_ABORTED"
+        },
+        {
+          "url": "https://www.google.com/recaptcha/api2/clr?k=6LdfpUwbAAAAAByGxkeotOcimlncEcJsQLlKQpSf",
+          "method": "POST",
+          "failureText": "net::ERR_ABORTED"
+        },
+        {
+          "url": "https://region1.google-analytics.com/g/collect?v=2&tid=G-EF4NXS7C2S&gtm=45je6c41v9125963221za20gxf1&_p=1796725533754&gcd=13l3l3l3l2l1&npa=0&dma=0&_eu=ABAI&are=1&cid=1913798195.1796725534&frm=0&ngs=1&pscdl=noapi&rcb=17&sr=1920x1080&uaa=&uab=&uafvl=&uam=&uamb=0&uap=&uapv=&uaw=0&ul=en-gb&_s=1&tag_exp=115938465~115938468~120213116~120385423~124324574~124324582~124706730~124706738&dl=https%3A%2F%2Fwww.bii.co.uk%2Fen%2F&dt=Development%20Finance%20Institution%20-%20British%20International%20Investment&sid=1796725534&sct=1&seg=0&en=page_view&_fv=1&_ss=1&_ee=1&tfd=4850",
+          "method": "POST",
+          "failureText": "net::ERR_ABORTED"
+        }
+      ],
+      "failedResponses": [],
+      "consoleErrorCount": 0,
+      "pageErrorCount": 0,
+      "warningCount": 0,
+      "analysis": {
+        "status": "ok",
+        "downReason": "",
+        "resourceIssues": [],
+        "jsIssues": [],
+        "cspIssues": [],
+        "cookieBannerMissing": false,
+        "cookieBannerIsNew": false,
+        "noiseCount": 0,
+        "hasNewIssues": false
+      }
+    },
+    {
+      "name": "BII Toolkit",
+      "url": "https://toolkit.bii.co.uk/",
+      "finalUrl": "https://toolkit.bii.co.uk/",
+      "title": "Home - BII Toolkit",
+      "mainStatus": 200,
+      "blocked": false,
+      "cookieBanner": {
+        "status": "shown",
+        "selectors": [
+          ".moove-gdpr-button-holder .moove-gdpr-infobar-allow-all"
+        ],
+        "selector": ".moove-gdpr-button-holder .moove-gdpr-infobar-allow-all",
+        "accepted": true,
+        "acceptMethod": "click"
+      },
+      "startedAt": "2026-12-08T10:25:27.609Z",
+      "finishedAt": "2026-12-08T10:25:38.898Z",
+      "navigationStatus": "ok",
+      "consoleMessages": [],
+      "pageErrors": [],
+      "failedRequests": [
+        {
+          "url": "https://region1.google-analytics.com/g/collect?v=2&tid=G-SPE8YWPYBR&gtm=45je6c41v9125847345za20gxf1&_p=1796725531844&gcd=13l3l3l3l2l1&npa=0&dma=0&_eu=ABAI&are=1&cid=1616045365.1796725532&frm=0&ngs=1&pscdl=noapi&rcb=8&sr=1920x1080&uaa=&uab=&uafvl=&uam=&uamb=0&uap=&uapv=&uaw=0&ul=en-gb&_s=1&tag_exp=115616986~115938466~115938468~120213116~120385423~124324574~124324582~124689246&dl=https%3A%2F%2Ftoolkit.bii.co.uk%2F&dt=Home%20-%20BII%20Toolkit&sid=1796725532&sct=1&seg=0&en=page_view&_fv=1&_ss=1&_ee=1&tfd=4728",
+          "method": "POST",
+          "failureText": "net::ERR_ABORTED"
+        }
+      ],
+      "failedResponses": [],
+      "consoleErrorCount": 0,
+      "pageErrorCount": 0,
+      "warningCount": 0,
+      "analysis": {
+        "status": "ok",
+        "downReason": "",
+        "resourceIssues": [],
+        "jsIssues": [],
+        "cspIssues": [],
+        "cookieBannerMissing": false,
+        "cookieBannerIsNew": false,
+        "noiseCount": 0,
+        "hasNewIssues": false
+      }
+    },
+    {
+      "name": "BII Finance Toolkit",
+      "url": "https://fintoolkit.bii.co.uk/",
+      "finalUrl": "https://fintoolkit.bii.co.uk/",
+      "title": "Home - FI Toolkit",
+      "mainStatus": 200,
+      "blocked": false,
+      "cookieBanner": {
+        "status": "shown",
+        "selectors": [
+          ".moove-gdpr-button-holder .moove-gdpr-infobar-allow-all"
+        ],
+        "selector": ".moove-gdpr-button-holder .moove-gdpr-infobar-allow-all",
+        "accepted": true,
+        "acceptMethod": "click"
+      },
+      "startedAt": "2026-12-08T10:25:28.122Z",
+      "finishedAt": "2026-12-08T10:25:38.787Z",
+      "navigationStatus": "ok",
+      "consoleMessages": [],
+      "pageErrors": [],
+      "failedRequests": [
+        {
+          "url": "https://region1.google-analytics.com/g/collect?v=2&tid=G-YKWFK0K6B2&gtm=45He6c41v847669655za208zd847669655xf1&_p=1796725532150&gcd=13l3l3l3l1l1&npa=0&dma=0&are=1&cid=2136963061.1796725532&frm=0&ngs=1&pscdl=noapi&rcb=6&sr=1920x1080&uaa=&uab=&uafvl=&uam=&uamb=0&uap=&uapv=&uaw=0&ul=en-gb&_s=1&tag_exp=115616985~115938465~115938468~119404696~120385422~121049589~124324574~124324582~124334916&sid=1796725532&sct=1&seg=0&dl=https%3A%2F%2Ffintoolkit.bii.co.uk%2F&dt=Home%20-%20FI%20Toolkit&en=page_view&_fv=1&_nsi=1&_ss=1&gap.plf=5&tfd=4079",
+          "method": "POST",
+          "failureText": "net::ERR_ABORTED"
+        },
+        {
+          "url": "https://region1.google-analytics.com/g/collect?v=2&tid=G-YKWFK0K6B2&gtm=45je6c41v9110056874za20gxf1&_p=1796725532150&gcd=13l3l3l3l2l1&npa=0&dma=0&_eu=ABAIAAQ&are=1&cid=2136963061.1796725532&frm=0&ngs=1&pscdl=noapi&rcb=18&sr=1920x1080&uaa=&uab=&uafvl=&uam=&uamb=0&uap=&uapv=&uaw=0&ul=en-gb&_s=1&tag_exp=115938465~115938468~120213116~120385422~124324574~124324582~124689245&dl=https%3A%2F%2Ffintoolkit.bii.co.uk%2F&dt=Home%20-%20FI%20Toolkit&sid=1796725532&sct=1&seg=1&en=page_view&_ee=1&tfd=9640",
+          "method": "POST",
+          "failureText": "net::ERR_ABORTED"
+        }
+      ],
+      "failedResponses": [],
+      "consoleErrorCount": 0,
+      "pageErrorCount": 0,
+      "warningCount": 0,
+      "analysis": {
+        "status": "ok",
+        "downReason": "",
+        "resourceIssues": [],
+        "jsIssues": [],
+        "cspIssues": [],
+        "cookieBannerMissing": false,
+        "cookieBannerIsNew": false,
+        "noiseCount": 0,
+        "hasNewIssues": false
+      }
+    },
+    {
+      "name": "BII Gender Toolkit",
+      "url": "https://gendertoolkit.bii.co.uk/",
+      "finalUrl": "https://gendertoolkit.bii.co.uk/",
+      "title": "Home | BII Gender Toolkit",
+      "mainStatus": 200,
+      "blocked": false,
+      "cookieBanner": {
+        "status": "shown",
+        "selectors": [
+          ".moove-gdpr-button-holder .moove-gdpr-infobar-allow-all"
+        ],
+        "selector": ".moove-gdpr-button-holder .moove-gdpr-infobar-allow-all",
+        "accepted": true,
+        "acceptMethod": "click"
+      },
+      "startedAt": "2026-12-08T10:25:28.120Z",
+      "finishedAt": "2026-12-08T10:25:39.032Z",
+      "navigationStatus": "ok",
+      "consoleMessages": [],
+      "pageErrors": [],
+      "failedRequests": [
+        {
+          "url": "https://region1.google-analytics.com/g/collect?v=2&tid=G-HLDKTHL08W&gtm=45je6c41z8d_G-HLDKTHL08Wza20ozb836245376zd836245376xf1&_p=1796725531843&gcd=13l3l3l3l1l1&npa=0&dma=0&are=1&cid=1752660346.1796725532&frm=0&pscdl=noapi&rcb=5&sr=1920x1080&uaa=&uab=&uafvl=&uam=&uamb=0&uap=&uapv=&uaw=0&ul=en-gb&_s=1&tag_exp=115938465~115938468~120385423~124324574~124324582~124706729~124706737&sid=1796725532&sct=1&seg=0&dl=https%3A%2F%2Fgendertoolkit.bii.co.uk%2F&dt=Home%20%7C%20BII%20Gender%20Toolkit&en=page_view&_fv=1&_nsi=1&_ss=1&tfd=4232",
+          "method": "POST",
+          "failureText": "net::ERR_ABORTED"
+        },
+        {
+          "url": "https://region1.google-analytics.com/g/collect?v=2&tid=G-TMPXPNBXZ4&gtm=45je6c41v9106316202za20gxf1&_p=1796725531843&gcd=13l3l3l3l2l1&npa=0&dma=0&_eu=ABAI&are=1&cid=1752660346.1796725532&frm=0&ngs=1&pscdl=noapi&rcb=17&sr=1920x1080&uaa=&uab=&uafvl=&uam=&uamb=0&uap=&uapv=&uaw=0&ul=en-gb&_s=1&tag_exp=115938465~115938468~120213116~120385422~124324574~124324582~124664541&dl=https%3A%2F%2Fgendertoolkit.bii.co.uk%2F&dt=Home%20%7C%20BII%20Gender%20Toolkit&sid=1796725532&sct=1&seg=0&en=page_view&_fv=1&_ss=1&_ee=1&tfd=4743",
+          "method": "POST",
+          "failureText": "net::ERR_ABORTED"
+        },
+        {
+          "url": "https://region1.google-analytics.com/g/collect?v=2&tid=G-HLDKTHL08W&gtm=45je6c41z8836245376za20gzb836245376zd836245376xf1&_p=1796725531843&gcd=13l3l3l3l1l1&npa=0&dma=0&_eu=AAAAAAQ&are=1&cid=1752660346.1796725532&frm=0&pscdl=noapi&rcb=5&sr=1920x1080&uaa=&uab=&uafvl=&uam=&uamb=0&uap=&uapv=&uaw=0&ul=en-gb&_s=2&tag_exp=115938465~115938468~120385423~124324574~124324582~124706729~124706737&sid=1796725532&sct=1&seg=0&dl=https%3A%2F%2Fgendertoolkit.bii.co.uk%2F&dt=Home%20%7C%20BII%20Gender%20Toolkit&en=Page%20View&_et=6&tfd=9241",
+          "method": "POST",
+          "failureText": "net::ERR_ABORTED"
+        }
+      ],
+      "failedResponses": [],
+      "consoleErrorCount": 0,
+      "pageErrorCount": 0,
+      "warningCount": 0,
+      "analysis": {
+        "status": "ok",
+        "downReason": "",
+        "resourceIssues": [],
+        "jsIssues": [],
+        "cspIssues": [],
+        "cookieBannerMissing": false,
+        "cookieBannerIsNew": false,
+        "noiseCount": 0,
+        "hasNewIssues": false
+      }
+    },
+    {
+      "name": "Orgvue",
+      "url": "https://www.orgvue.com/",
+      "finalUrl": "https://www.orgvue.com/",
+      "title": "Organizational Design & Workforce Planning Platform | Orgvue",
+      "mainStatus": 200,
+      "blocked": false,
+      "cookieBanner": {
+        "status": "shown",
+        "selectors": [
+          "#CybotCookiebotDialogBodyLevelButtonLevelOptinAllowAll"
+        ],
+        "selector": "#CybotCookiebotDialogBodyLevelButtonLevelOptinAllowAll",
+        "accepted": true,
+        "acceptMethod": "click"
+      },
+      "startedAt": "2026-12-08T10:25:41.870Z",
+      "finishedAt": "2026-12-08T10:26:04.933Z",
+      "navigationStatus": "ok",
+      "consoleMessages": [],
+      "pageErrors": [],
+      "failedRequests": [
+        {
+          "url": "https://distillery.wistia.com/x",
+          "method": "POST",
+          "failureText": "net::ERR_ABORTED"
+        },
+        {
+          "url": "https://distillery.wistia.com/x",
+          "method": "POST",
+          "failureText": "net::ERR_ABORTED"
+        },
+        {
+          "url": "https://region1.analytics.google.com/g/collect?v=2&tid=G-YJZ4HWFNGM&gtm=45je6c41v878621625za20ozb811637433zd811637433xf1&_p=1796725542124&_gaz=1&gcs=G111&gcd=13r3r3r3r5l1&npa=0&dma=0&gdid=dMWZhNz&ecid=782211826&_eu=AAAAAGAC&are=1&cid=310274329.1796725551&ec_mode=a&frm=0&pscdl=noapi&rcb=14&sr=1920x1080&uaa=&uab=&uafvl=&uam=&uamb=0&uap=&uapv=&uaw=0&ul=en-gb&gaf=2&_s=1&tag_exp=115938466~115938469~120213116~120385422~124324574~124324582~124689245~124706729~124706737&sid=1796725551&sct=1&seg=0&dl=https%3A%2F%2Fwww.orgvue.com%2F&dt=Organizational%20Design%20%26%20Workforce%20Planning%20Platform%20%7C%20Orgvue&_tu=CA&en=page_view&_fv=1&_nsi=1&_ss=1&tfd=9140",
+          "method": "POST",
+          "failureText": "net::ERR_ABORTED"
+        },
+        {
+          "url": "https://px.ads.linkedin.com/wa/?medium=fetch&fmt=g",
+          "method": "POST",
+          "failureText": "net::ERR_ABORTED"
+        },
+        {
+          "url": "https://www.google.com/rmkt/collect/1069491550/?random=1796725553524&cv=11&fst=1796725553524&fmt=8&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be6c41v9104139319za20ozb811637433zd811637433xecxf1&gcd=13r3r3r3r5l1&dma=0&tag_exp=115938466~115938469~117776795~120213116~120385423~121049589~123322203~123785232~124324574~124324582~124411062~124664541~124706730~124706738&u_w=1920&u_h=1080&url=https%3A%2F%2Fwww.orgvue.com%2F&rcb=13&frm=0&tiba=Organizational%20Design%20%26%20Workforce%20Planning%20Platform%20%7C%20Orgvue&did=dMWZhNz%2CdZTQ1Zm&gdid=dMWZhNz.dZTQ1Zm&hn=www.googleadservices.com&npa=0&us_privacy=1---&pscdl=noapi&auid=549035657.1796725554&uaa=&uab=&uafvl=&uamb=0&uam=&uap=&uapv=&uaw=0&_tu=CA&data=event%3Dgtag.config&ept=68&gcp=5",
+          "method": "POST",
+          "failureText": "net::ERR_ABORTED"
+        },
+        {
+          "url": "https://www.google.com/ccm/collect?rcb=13&frm=0&apvc=1&auid=549035657.1796725554&dt=Organizational%20Design%20%26%20Workforce%20Planning%20Platform%20%7C%20Orgvue&tid=AW-1069491550&en=page_view&dl=https%3A%2F%2Fwww.orgvue.com%2F&scrsrc=www.googletagmanager.com&rnd=166454585.1796725554&navt=n&npa=0&us_privacy=1---&did=dMWZhNz%2CdZTQ1Zm&gdid=dMWZhNz.dZTQ1Zm&_tu=CA&gtm=45be6c41v9104139319za20ozb811637433zd811637433xecxf1&gcs=G111&gcd=13r3r3r3r5l1&dma=0&tag_exp=115938466~115938469~117776795~120213116~120385423~121049589~123322203~123785232~124324574~124324582~124411062~124664541~124706730~124706738&tft=1796725553577&tfd=11586&_gsid=RTCI0t_zH1WLWLYkq2s3hbovA-Zb_noGKA&tids=AW-1069491550&fmt=8",
+          "method": "POST",
+          "failureText": "net::ERR_ABORTED"
+        },
+        {
+          "url": "https://ad.doubleclick.net/ccm/s/collect?_gsid=RTCI0t_zH1WLWLYkq2s3hbovA-Zb_noGKA&auid=549035657.1796725554&gtm=45be6c41v9104139319za20ozb811637433zd811637433xecxf1&fmt=8",
+          "method": "POST",
+          "failureText": "net::ERR_ABORTED"
+        }
+      ],
+      "failedResponses": [],
+      "consoleErrorCount": 0,
+      "pageErrorCount": 0,
+      "warningCount": 0,
+      "analysis": {
+        "status": "ok",
+        "downReason": "",
+        "resourceIssues": [],
+        "jsIssues": [],
+        "cspIssues": [],
+        "cookieBannerMissing": false,
+        "cookieBannerIsNew": false,
+        "noiseCount": 0,
+        "hasNewIssues": false
+      }
+    },
+    {
+      "name": "Wealthtime",
+      "url": "https://www.wealthtime.com/",
+      "finalUrl": "https://www.wealthtime.com/",
+      "title": "Wealthtime | Human at the front. Smart at the core.",
+      "mainStatus": 200,
+      "blocked": false,
+      "cookieBanner": {
+        "status": "shown",
+        "selectors": [
+          ".moove-gdpr-button-holder .moove-gdpr-infobar-allow-all"
+        ],
+        "selector": ".moove-gdpr-button-holder .moove-gdpr-infobar-allow-all",
+        "accepted": true,
+        "acceptMethod": "click"
+      },
+      "startedAt": "2026-12-08T10:25:41.743Z",
+      "finishedAt": "2026-12-08T10:25:53.966Z",
+      "navigationStatus": "ok",
+      "consoleMessages": [],
+      "pageErrors": [],
+      "failedRequests": [
+        {
+          "url": "https://pagead2.googlesyndication.com/ccm/collect?rcb=15&frm=0&apvc=1&ae=g&en=page_view&dl=https%3A%2F%2Fwww.wealthtime.com%2F&scrsrc=www.googletagmanager.com&rnd=921930276.1796725544&navt=n&npa=1&ep.ads_data_redaction=0&gtm=45He6c41v9136161034za200zd9136161034xeaxf1&gcs=G100&gcd=13p3p3p3p5l1&dma_cps=-&dma=0&tag_exp=115616985~115938465~115938468~120385422~121049589~124324574~124324582~124334914~124706729~124706737&tft=1796725543802&tfd=1941&gap.plf=5&fmt=8",
+          "method": "POST",
+          "failureText": "net::ERR_ABORTED"
+        },
+        {
+          "url": "https://pagead2.googlesyndication.com/ccm/collect?rcb=17&frm=0&apvc=0&tid=AW-18383298388&en=page_view&dl=https%3A%2F%2Fwww.wealthtime.com%2F&scrsrc=www.googletagmanager.com&rnd=921930276.1796725544&navt=n&npa=1&gtm=45be6c41v9263100613za20ozb9136161034zd9136161034xecxf1&gcs=G100&gcd=13p3p3p3p5l1&dma_cps=-&dma=0&tag_exp=115616985~115938465~115938469~118012009~120213116~120385423~124324574~124324582~124664542&tft=1796725543969&tfd=2108&gap.plf=5&tids=AW-18383298388&fmt=8",
+          "method": "POST",
+          "failureText": "net::ERR_ABORTED"
+        },
+        {
+          "url": "https://region1.google-analytics.com/g/collect?v=2&tid=G-9SWB1NBYK8&gtm=45je6c41v9136164789za20ozb9136161034zd9136161034xf1&_p=1796725542625&gcs=G100&gcd=13p3p3p3p5l1&npa=1&dma_cps=-&dma=0&_eu=AAAAAGAC&are=1&cid=846940358.1796725544&frm=0&pscdl=denied&rcb=13&sr=1920x1080&uaa=&uab=&uafvl=&uam=&uamb=0&uap=&uapv=&uaw=0&ul=en-gb&gaf=2&_s=1&tag_exp=115616986~115938465~115938469~120213116~120385423~121049589~123785233~124324574~124324582~124334916&sid=1796725544&sct=1&seg=0&dl=https%3A%2F%2Fwww.wealthtime.com%2F&dt=Wealthtime%20%7C%20Human%20at%20the%20front.%20Smart%20at%20the%20core.&en=page_view&_fv=1&_nsi=1&_ss=1&tfd=2238",
+          "method": "POST",
+          "failureText": "net::ERR_ABORTED"
+        },
+        {
+          "url": "https://www.google.com/rmkt/collect/18383298388/?random=1796725545759&cv=11&fst=1796725545759&fmt=8&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be6c41v9263100613za20ozb9136161034zd9136161034xecxf1&gcd=13r3r3r3r5l1&dma=0&tag_exp=115616985~115938465~115938469~118012009~120213116~120385423~123322201~124324574~124324582~124664542&rcb=17&frm=0&hn=www.googleadservices.com&npa=0&pscdl=noapi&auid=1824746278.1796725546&uaa=&uab=&uafvl=&uamb=0&uam=&uap=&uapv=&uaw=0&data=event%3Dgtag.config&gap.plf=5&ept=68&gcp=5",
+          "method": "POST",
+          "failureText": "net::ERR_ABORTED"
+        },
+        {
+          "url": "https://region1.google-analytics.com/g/collect?v=2&tid=G-9SWB1NBYK8&gtm=45je6c41v9136164789za20gzb9136161034zd9136161034xf1&_p=1796725542625&gcs=G100&gcd=13p3p3p3p5l1&npa=1&dma_cps=-&dma=0&_eu=AEAAAGAC&ae=a&are=1&cid=846940358.1796725544&frm=0&pscdl=denied&rcb=13&sr=1920x1080&uaa=&uab=&uafvl=&uam=&uamb=0&uap=&uapv=&uaw=0&ul=en-gb&gaf=2&_s=2&tag_exp=115616986~115938465~115938469~120213116~120385423~121049589~123785233~124324574~124324582~124334916&sid=1796725544&sct=1&seg=0&dl=https%3A%2F%2Fwww.wealthtime.com%2F&dt=Wealthtime%20%7C%20Human%20at%20the%20front.%20Smart%20at%20the%20core.&en=scroll&epn.percent_scrolled=90&_et=12&tfd=3951",
+          "method": "POST",
+          "failureText": "net::ERR_ABORTED"
+        },
+        {
+          "url": "https://www.google.com/ccm/collect?rcb=15&frm=0&apvc=1&ae=g&auid=1824746278.1796725546&dt=Wealthtime%20%7C%20Human%20at%20the%20front.%20Smart%20at%20the%20core.&en=consent_update&dl=https%3A%2F%2Fwww.wealthtime.com%2F&scrsrc=www.googletagmanager.com&rnd=921930276.1796725544&navt=n&npa=0&ep.ads_data_redaction=0&gcu=1&gtm=45He6c41v9136161034za200zd9136161034xeaxf1&gcs=G111&gcd=13r3r3r3r5l1&dma=0&tag_exp=115616985~115938465~115938468~120385422~121049589~123322201~124324574~124324582~124334914~124706729~124706737&tft=1796725545830&tfd=3969&gap.plf=5&fmt=8",
+          "method": "POST",
+          "failureText": "net::ERR_ABORTED"
+        },
+        {
+          "url": "https://region1.analytics.google.com/g/collect?v=2&tid=G-9SWB1NBYK8&gtm=45je6c41v9136164789za20gzb9136161034zd9136161034xf1&_p=1796725542625&_gaz=1&gcs=G111&gcu=1&gcd=13r3r3r3r5l1&npa=0&dma=0&_eu=AAAAAGQC&are=1&cid=846940358.1796725544&frm=0&gcut=3&pscdl=noapi&rcb=13&sr=1920x1080&uaa=&uab=&uafvl=&uam=&uamb=0&uap=&uapv=&uaw=0&ul=en-gb&gaf=2&_s=3&tag_exp=115616986~115938465~115938469~120213116~120385423~121049589~123785233~124324574~124324582~124334916&sid=1796725544&sct=1&seg=0&dl=https%3A%2F%2Fwww.wealthtime.com%2F&dt=Wealthtime%20%7C%20Human%20at%20the%20front.%20Smart%20at%20the%20core.&en=user_engagement&ep.ga_temp_client_id=846940358.1796725544&_et=1695&tfd=3952",
+          "method": "POST",
+          "failureText": "net::ERR_ABORTED"
+        },
+        {
+          "url": "https://ad.doubleclick.net/ccm/s/collect?auid=1824746278.1796725546&gtm=45He6c41v9136161034za200zd9136161034xeaxf1&fmt=8",
+          "method": "POST",
+          "failureText": "net::ERR_ABORTED"
+        },
+        {
+          "url": "https://px.ads.linkedin.com/wa/?medium=fetch&fmt=g",
+          "method": "POST",
+          "failureText": "net::ERR_ABORTED"
+        }
+      ],
+      "failedResponses": [],
+      "consoleErrorCount": 0,
+      "pageErrorCount": 0,
+      "warningCount": 0,
+      "analysis": {
+        "status": "ok",
+        "downReason": "",
+        "resourceIssues": [],
+        "jsIssues": [],
+        "cspIssues": [],
+        "cookieBannerMissing": false,
+        "cookieBannerIsNew": false,
+        "noiseCount": 0,
+        "hasNewIssues": false
+      }
+    },
+    {
+      "name": "AECF Africa",
+      "url": "https://www.aecfafrica.org/",
+      "finalUrl": "https://www.aecfafrica.org/",
+      "title": "Home - AECF",
+      "mainStatus": 200,
+      "blocked": false,
+      "cookieBanner": {
+        "status": "shown",
+        "selectors": [
+          ".moove-gdpr-button-holder .moove-gdpr-infobar-allow-all"
+        ],
+        "selector": ".moove-gdpr-button-holder .moove-gdpr-infobar-allow-all",
+        "accepted": true,
+        "acceptMethod": "click"
+      },
+      "startedAt": "2026-12-08T10:25:41.597Z",
+      "finishedAt": "2026-12-08T10:25:58.175Z",
+      "navigationStatus": "ok",
+      "consoleMessages": [],
+      "pageErrors": [],
+      "failedRequests": [
+        {
+          "url": "https://region1.google-analytics.com/g/collect?v=2&tid=G-EN81SHNPWN&gtm=45je6c41v9136007004za208zd9136007004xf1&_p=1796725542184&gcd=13l3l3l3l1l1&npa=0&dma=0&gdid=dZTNiMT&are=1&cid=861595601.1796725543&frm=0&ngs=1&pscdl=noapi&rcb=0&sr=1920x1080&uaa=&uab=&uafvl=&uam=&uamb=0&uap=&uapv=&uaw=0&ul=en-gb&_s=1&tag_exp=115938465~115938468~119404697~120213116~120385423~124324574~124324582~124689246~124706729~124706737&sid=1796725542&sct=1&seg=0&dl=https%3A%2F%2Fwww.aecfafrica.org%2F&dt=Home%20-%20AECF&en=page_view&_fv=1&_nsi=1&_ss=1&_ee=1&tfd=1055",
+          "method": "POST",
+          "failureText": "net::ERR_ABORTED"
+        },
+        {
+          "url": "https://region1.analytics.google.com/g/collect?v=2&tid=G-NG3FQQN2L8&gtm=45je6c41v875068285za20ozb862012070zd862012070xf1&_p=1796725542184&_gaz=1&gcd=13l3l3l3l1l1&npa=0&dma=0&_eu=EAAAAGA&_ng=1&are=1&cid=861595601.1796725543&frm=0&ir=1&pscdl=noapi&rcb=5&sr=1920x1080&uaa=&uab=&uafvl=&uam=&uamb=0&uap=&uapv=&uaw=0&ul=en-gb&gaf=2&_s=1&tag_exp=115938465~115938468~120213116~120385422~124324574~124324582~124334915~124706729~124706737&sid=1796725545&sct=1&seg=0&dl=https%3A%2F%2Fwww.aecfafrica.org%2F&dt=Home%20-%20AECF&en=page_view&_fv=1&_ss=1&tfd=3883",
+          "method": "POST",
+          "failureText": "net::ERR_ABORTED"
+        },
+        {
+          "url": "https://www.google.com/recaptcha/api2/clr?k=6LfSeKsfAAAAAJAgRNCX3-Rc6codLNoAYvUH-pOH",
+          "method": "POST",
+          "failureText": "net::ERR_ABORTED"
+        },
+        {
+          "url": "https://www.google.com/recaptcha/api2/clr?k=6LfSeKsfAAAAAJAgRNCX3-Rc6codLNoAYvUH-pOH",
+          "method": "POST",
+          "failureText": "net::ERR_ABORTED"
+        },
+        {
+          "url": "https://www.google.com/recaptcha/api2/clr?k=6LfSeKsfAAAAAJAgRNCX3-Rc6codLNoAYvUH-pOH",
+          "method": "POST",
+          "failureText": "net::ERR_ABORTED"
+        },
+        {
+          "url": "https://region1.analytics.google.com/g/collect?v=2&tid=G-NG3FQQN2L8&gtm=45je6c41v875068285z8862012070za20gzb862012070zd862012070xf1&_p=1796725542184&gcd=13l3l3l3l1l1&npa=0&dma=0&_eu=EAAAAGQ&_ng=1&are=1&cid=861595601.1796725543&frm=0&ir=1&pscdl=noapi&rcb=5&sr=1920x1080&uaa=&uab=&uafvl=&uam=&uamb=0&uap=&uapv=&uaw=0&ul=en-gb&gaf=2&_s=2&tag_exp=115938465~115938468~120213116~120385422~124324574~124324582~124334915~124706729~124706737&sid=1796725545&sct=1&seg=0&dl=https%3A%2F%2Fwww.aecfafrica.org%2F&dt=Home%20-%20AECF&en=GA4&_et=10&tfd=8906",
+          "method": "POST",
+          "failureText": "net::ERR_ABORTED"
+        }
+      ],
+      "failedResponses": [
+        {
+          "url": "https://public.tableau.com/api/exp/sites/49f38034-8408-4682-90f1-dbf6d81cbe59/extensions?type=workspace",
+          "status": 404,
+          "resourceType": "xhr"
+        },
+        {
+          "url": "https://public.tableau.com/api/exp/sites/49f38034-8408-4682-90f1-dbf6d81cbe59/packages/rest-allowlist",
+          "status": 404,
+          "resourceType": "xhr"
+        }
+      ],
+      "consoleErrorCount": 0,
+      "pageErrorCount": 0,
+      "warningCount": 0,
+      "analysis": {
+        "status": "ok",
+        "downReason": "",
+        "resourceIssues": [],
+        "jsIssues": [],
+        "cspIssues": [],
+        "cookieBannerMissing": false,
+        "cookieBannerIsNew": false,
+        "noiseCount": 2,
+        "hasNewIssues": false
+      }
+    },
+    {
+      "name": "Antin Infrastructure Partners",
+      "url": "https://www.antin-ip.com/",
+      "finalUrl": "https://www.antin-ip.com/",
+      "title": "Antin | Seeing potential, delivering value",
+      "mainStatus": 200,
+      "blocked": false,
+      "cookieBanner": {
+        "status": "shown",
+        "selectors": [
+          "#ccc-notify-accept"
+        ],
+        "selector": "#ccc-notify-accept",
+        "accepted": true,
+        "acceptMethod": "click"
+      },
+      "startedAt": "2026-12-08T10:25:49.404Z",
+      "finishedAt": "2026-12-08T10:26:01.307Z",
+      "navigationStatus": "ok",
+      "consoleMessages": [],
+      "pageErrors": [],
+      "failedRequests": [
+        {
+          "url": "https://www.antin-ip.com/wp-content/uploads/2024/04/antin_opener_1080p_6000k.mp4",
+          "method": "GET",
+          "failureText": "net::ERR_ABORTED"
+        },
+        {
+          "url": "https://region1.analytics.google.com/g/collect?v=2&tid=G-PXCHPL6QHM&gtm=45je6c41v894413444za20ozb76074842zd76074842xf1&_p=1796725549692&_gaz=1&gcd=13l3l3l3l1l1&npa=0&dma=0&_eu=AAAAAGA&are=1&cid=2100025903.1796725552&frm=0&pscdl=noapi&rcb=5&sr=1920x1080&uaa=&uab=&uafvl=&uam=&uamb=0&uap=&uapv=&uaw=0&ul=en-gb&gaf=2&_s=1&tag_exp=115616986~115938465~115938468~120213116~120385422~124324574~124324582~124334916~124664543&sid=1796725551&sct=1&seg=0&dl=https%3A%2F%2Fwww.antin-ip.com%2F&dt=Antin%20%7C%20Seeing%20potential%2C%20delivering%20value&en=page_view&_fv=1&_nsi=1&_ss=1&tfd=2030",
+          "method": "POST",
+          "failureText": "net::ERR_ABORTED"
+        },
+        {
+          "url": "https://www.google.com/recaptcha/api2/clr?k=6LcyV9cqAAAAACFbjvuX6T_EcTJOYYUASA9a-ISg",
+          "method": "POST",
+          "failureText": "net::ERR_ABORTED"
+        },
+        {
+          "url": "https://region1.analytics.google.com/g/collect?v=2&tid=G-PXCHPL6QHM&gtm=45je6c41v894413444z876074842za20gzb76074842zd76074842xf1&_p=1796725549692&gcd=13l3l3l3l1l1&npa=0&dma=0&_eu=AAAAAGQ&are=1&cid=2100025903.1796725552&frm=0&pscdl=noapi&rcb=5&sr=1920x1080&uaa=&uab=&uafvl=&uam=&uamb=0&uap=&uapv=&uaw=0&ul=en-gb&gaf=2&_s=2&tag_exp=115616986~115938465~115938468~120213116~120385422~124324574~124324582~124334916~124664543&sid=1796725551&sct=1&seg=0&dl=https%3A%2F%2Fwww.antin-ip.com%2F&dt=Antin%20%7C%20Seeing%20potential%2C%20delivering%20value&en=GA4%20page%20view&_et=8&tfd=7042",
+          "method": "POST",
+          "failureText": "net::ERR_ABORTED"
+        }
+      ],
+      "failedResponses": [],
+      "consoleErrorCount": 0,
+      "pageErrorCount": 0,
+      "warningCount": 0,
+      "analysis": {
+        "status": "ok",
+        "downReason": "",
+        "resourceIssues": [],
+        "jsIssues": [],
+        "cspIssues": [],
+        "cookieBannerMissing": false,
+        "cookieBannerIsNew": false,
+        "noiseCount": 0,
+        "hasNewIssues": false
+      }
+    },
+    {
+      "name": "ESR Europe",
+      "url": "https://esr.eu.com/",
+      "finalUrl": "https://esr.eu.com/",
+      "title": "ESR Europe l Home",
+      "mainStatus": 200,
+      "blocked": false,
+      "cookieBanner": {
+        "status": "shown",
+        "selectors": [
+          ".moove-gdpr-button-holder .moove-gdpr-infobar-allow-all"
+        ],
+        "selector": ".moove-gdpr-button-holder .moove-gdpr-infobar-allow-all",
+        "accepted": true,
+        "acceptMethod": "click"
+      },
+      "startedAt": "2026-12-08T10:25:55.956Z",
+      "finishedAt": "2026-12-08T10:26:08.301Z",
+      "navigationStatus": "ok",
+      "consoleMessages": [],
+      "pageErrors": [],
+      "failedRequests": [
+        {
+          "url": "https://esr.eu.com/wp-content/uploads/2023/10/website-video.mp4",
+          "method": "GET",
+          "failureText": "net::ERR_ABORTED"
+        },
+        {
+          "url": "https://region1.google-analytics.com/g/collect?v=2&tid=G-5JHDW03F4N&gtm=45je6c41v9109145559za208zd9109145559xf1&_p=1796725560000&gcd=13l3l3l3l1l1&npa=0&dma=0&are=1&cid=1829170822.1796725560&frm=0&ngs=1&pscdl=noapi&rcb=6&sr=1920x1080&uaa=&uab=&uafvl=&uam=&uamb=0&uap=&uapv=&uaw=0&ul=en-gb&_s=1&tag_exp=115616986~115938465~115938468~120213116~120385422~124324574~124324582~124334916~124760742&sid=1796725560&sct=1&seg=0&dl=https%3A%2F%2Fesr.eu.com%2F&dt=ESR%20Europe%20l%20Home&en=page_view&_fv=1&_nsi=1&_ss=1&_ee=1&tfd=3806",
+          "method": "POST",
+          "failureText": "net::ERR_ABORTED"
+        }
+      ],
+      "failedResponses": [],
+      "consoleErrorCount": 0,
+      "pageErrorCount": 0,
+      "warningCount": 0,
+      "analysis": {
+        "status": "ok",
+        "downReason": "",
+        "resourceIssues": [],
+        "jsIssues": [],
+        "cspIssues": [],
+        "cookieBannerMissing": false,
+        "cookieBannerIsNew": false,
+        "noiseCount": 0,
+        "hasNewIssues": false
+      }
+    },
+    {
+      "name": "ATLAS Infrastructure",
+      "url": "https://www.atlasinfrastructure.com/",
+      "finalUrl": "https://www.atlasinfrastructure.com/",
+      "title": "Home - atlas",
+      "mainStatus": 200,
+      "blocked": false,
+      "cookieBanner": {
+        "status": "shown",
+        "selectors": [
+          ".moove-gdpr-button-holder .moove-gdpr-infobar-allow-all"
+        ],
+        "selector": ".moove-gdpr-button-holder .moove-gdpr-infobar-allow-all",
+        "accepted": true,
+        "acceptMethod": "click"
+      },
+      "startedAt": "2026-12-08T10:25:59.847Z",
+      "finishedAt": "2026-12-08T10:26:10.881Z",
+      "navigationStatus": "ok",
+      "consoleMessages": [],
+      "pageErrors": [],
+      "failedRequests": [
+        {
+          "url": "https://www.google.com/recaptcha/api2/clr?k=6LcyLLomAAAAAKKmvSw8QVUCCrKLasLQulWXJFpo",
+          "method": "POST",
+          "failureText": "net::ERR_ABORTED"
+        },
+        {
+          "url": "https://www.google.com/recaptcha/api2/clr?k=6LcyLLomAAAAAKKmvSw8QVUCCrKLasLQulWXJFpo",
+          "method": "POST",
+          "failureText": "net::ERR_ABORTED"
+        },
+        {
+          "url": "https://www.google.com/recaptcha/api2/clr?k=6LcyLLomAAAAAKKmvSw8QVUCCrKLasLQulWXJFpo",
+          "method": "POST",
+          "failureText": "net::ERR_ABORTED"
+        },
+        {
+          "url": "https://region1.google-analytics.com/g/collect?v=2&tid=G-RE18TSEECV&gtm=45je6c41h1v9100930877za20ozb844102263zd844102263xf1&_p=1796725563747&gcd=13l3l3l3l1l1&npa=0&dma=0&are=1&cid=68518260.1796725564&frm=0&ngs=1&pscdl=noapi&rcb=18&sr=1920x1080&uaa=&uab=&uafvl=&uam=&uamb=0&uap=&uapv=&uaw=0&ul=en-gb&_s=1&tag_exp=115938465~115938469~120213116~120385423~124324574~124324582~124334915&sid=1796725564&sct=1&seg=0&dl=https%3A%2F%2Fwww.atlasinfrastructure.com%2F&dt=Home%20-%20atlas&en=page_view&_fv=1&_ss=1&tfd=4528",
+          "method": "POST",
+          "failureText": "net::ERR_ABORTED"
+        }
+      ],
+      "failedResponses": [],
+      "consoleErrorCount": 0,
+      "pageErrorCount": 0,
+      "warningCount": 0,
+      "analysis": {
+        "status": "ok",
+        "downReason": "",
+        "resourceIssues": [],
+        "jsIssues": [],
+        "cspIssues": [],
+        "cookieBannerMissing": false,
+        "cookieBannerIsNew": false,
+        "noiseCount": 0,
+        "hasNewIssues": false
+      }
+    },
+    {
+      "name": "Beacon Therapeutics",
+      "url": "https://www.beacontx.com/",
+      "finalUrl": "https://www.beacontx.com/",
+      "title": "Home - Beacon Therapeutics",
+      "mainStatus": 200,
+      "blocked": false,
+      "cookieBanner": {
+        "status": "shown",
+        "selectors": [
+          ".cmplz-btn.cmplz-accept"
+        ],
+        "selector": ".cmplz-btn.cmplz-accept",
+        "accepted": true,
+        "acceptMethod": "click"
+      },
+      "startedAt": "2026-12-08T10:26:03.044Z",
+      "finishedAt": "2026-12-08T10:26:19.221Z",
+      "navigationStatus": "ok",
+      "consoleMessages": [],
+      "pageErrors": [],
+      "failedRequests": [
+        {
+          "url": "https://www.google.com/ccm/collect?rcb=4&frm=0&apvc=1&ae=g&auid=761177122.1796725568&dt=Home%20-%20Beacon%20Therapeutics&en=page_view&dl=https%3A%2F%2Fwww.beacontx.com%2F&scrsrc=www.googletagmanager.com&rnd=337924357.1796725568&navt=n&npa=0&ep.ads_data_redaction=0&gtm=45He6c41v9138182904za200zd9138182904xeaxf1&gcd=13l3l3l3l1l1&dma=0&tag_exp=115938465~115938469~120385423~123322201~123785233~124324574~124324582~124689245&tft=1796725568567&tfd=5195&fmt=8",
+          "method": "POST",
+          "failureText": "net::ERR_ABORTED"
+        },
+        {
+          "url": "https://ad.doubleclick.net/ccm/s/collect?auid=761177122.1796725568&gtm=45He6c41v9138182904za200zd9138182904xeaxf1&fmt=8",
+          "method": "POST",
+          "failureText": "net::ERR_ABORTED"
+        },
+        {
+          "url": "https://region1.google-analytics.com/g/collect?v=2&tid=G-S2K2809XG4&gtm=45je6c41v9122933110za20ozb9138182904zd9138182904xf1&_p=1796725567394&gcd=13l3l3l3l1l1&npa=0&dma=0&are=1&cid=823005459.1796725569&frm=0&ngs=1&pscdl=noapi&rcb=13&sr=1920x1080&uaa=&uab=&uafvl=&uam=&uamb=0&uap=&uapv=&uaw=0&ul=en-gb&_s=1&tag_exp=115938465~115938468~120213116~120385422~124324574~124324582&sid=1796725569&sct=1&seg=0&dl=https%3A%2F%2Fwww.beacontx.com%2F&dt=Home%20-%20Beacon%20Therapeutics&en=page_view&_fv=1&_nsi=1&_ss=1&tfd=5745",
+          "method": "POST",
+          "failureText": "net::ERR_ABORTED"
+        },
+        {
+          "url": "https://region1.google-analytics.com/g/collect?v=2&tid=G-S2K2809XG4&gtm=45je6c41v9122933110z89138182904za20gzb9138182904zd9138182904xf1&_p=1796725567394&gcd=13l3l3l3l1l1&npa=0&dma=0&_eu=AAAAAAQ&are=1&cid=823005459.1796725569&frm=0&ngs=1&pscdl=noapi&rcb=13&sr=1920x1080&uaa=&uab=&uafvl=&uam=&uamb=0&uap=&uapv=&uaw=0&ul=en-gb&_s=2&tag_exp=115938465~115938468~120213116~120385422~124324574~124324582&sid=1796725569&sct=1&seg=0&dl=https%3A%2F%2Fwww.beacontx.com%2F&dt=Home%20-%20Beacon%20Therapeutics&en=GA4%20all%20events&_et=9&tfd=10759",
+          "method": "POST",
+          "failureText": "net::ERR_ABORTED"
+        }
+      ],
+      "failedResponses": [],
+      "consoleErrorCount": 0,
+      "pageErrorCount": 0,
+      "warningCount": 0,
+      "analysis": {
+        "status": "ok",
+        "downReason": "",
+        "resourceIssues": [],
+        "jsIssues": [],
+        "cspIssues": [],
+        "cookieBannerMissing": false,
+        "cookieBannerIsNew": false,
+        "noiseCount": 0,
+        "hasNewIssues": false
+      }
+    },
+    {
+      "name": "HICL Infrastructure",
+      "url": "https://www.hicl.com/",
+      "finalUrl": "https://www.hicl.com/",
+      "title": "Homepage - HICL",
+      "mainStatus": 200,
+      "blocked": false,
+      "cookieBanner": {
+        "status": "shown",
+        "selectors": [
+          ".moove-gdpr-button-holder .moove-gdpr-infobar-allow-all"
+        ],
+        "selector": ".moove-gdpr-button-holder .moove-gdpr-infobar-allow-all",
+        "accepted": true,
+        "acceptMethod": "click"
+      },
+      "startedAt": "2026-12-08T10:26:07.009Z",
+      "finishedAt": "2026-12-08T10:26:46.466Z",
+      "navigationStatus": "ok",
+      "consoleMessages": [],
+      "pageErrors": [],
+      "failedRequests": [
+        {
+          "url": "https://region1.analytics.google.com/g/collect?v=2&tid=G-M0EZF0SPYL&gtm=45je6c41v895822171za20ozb71888567zd71888567xf1&_p=1796725593229&_gaz=1&gcd=13l3l3l3l1l1&npa=0&dma=0&_eu=AAAAAGA&are=1&cid=90407704.1796725595&frm=0&pscdl=noapi&rcb=18&sr=1920x1080&uaa=&uab=&uafvl=&uam=&uamb=0&uap=&uapv=&uaw=0&ul=en-gb&gaf=2&_s=1&tag_exp=115938465~115938468~119404696~120213116~120385422~124324574~124324582&sid=1796725595&sct=1&seg=0&dl=https%3A%2F%2Fwww.hicl.com%2F&dt=Homepage%20-%20HICL&en=page_view&_fv=1&_nsi=1&_ss=1&tfd=16495",
+          "method": "POST",
+          "failureText": "net::ERR_ABORTED"
+        }
+      ],
+      "failedResponses": [],
+      "consoleErrorCount": 0,
+      "pageErrorCount": 0,
+      "warningCount": 0,
+      "analysis": {
+        "status": "ok",
+        "downReason": "",
+        "resourceIssues": [],
+        "jsIssues": [],
+        "cspIssues": [],
+        "cookieBannerMissing": false,
+        "cookieBannerIsNew": false,
+        "noiseCount": 0,
+        "hasNewIssues": false
+      }
+    },
+    {
+      "name": "TRIG",
+      "url": "https://www.trig-ltd.com/",
+      "finalUrl": "https://www.trig-ltd.com/",
+      "title": "Home - TRIG",
+      "mainStatus": 200,
+      "blocked": false,
+      "cookieBanner": {
+        "status": "shown",
+        "selectors": [
+          ".moove-gdpr-button-holder .moove-gdpr-infobar-allow-all"
+        ],
+        "selector": ".moove-gdpr-button-holder .moove-gdpr-infobar-allow-all",
+        "accepted": true,
+        "acceptMethod": "click"
+      },
+      "startedAt": "2026-12-08T10:26:18.009Z",
+      "finishedAt": "2026-12-08T10:26:52.836Z",
+      "navigationStatus": "ok",
+      "consoleMessages": [
+        {
+          "type": "error",
+          "text": "Failed to load resource: the server responded with a status of 403 ()",
+          "location": "https://assets.investisdigital.com/native-tools/i18n/clients/TRIG/ticker/en-gb.json:0:0",
+          "phase": "load"
+        },
+        {
+          "type": "error",
+          "text": "Failed to load resource: the server responded with a status of 403 ()",
+          "location": "https://assets.investisdigital.com/native-tools/i18n/clients/TRIG/ticker/en-gb.json:0:0",
+          "phase": "load"
+        },
+        {
+          "type": "error",
+          "text": "Failed to load resource: the server responded with a status of 403 ()",
+          "location": "https://assets.investisdigital.com/native-tools/i18n/clients/TRIG/ticker/en-gb.json:0:0",
+          "phase": "load"
+        }
+      ],
+      "pageErrors": [],
+      "failedRequests": [
+        {
+          "url": "https://region1.analytics.google.com/g/collect?v=2&tid=G-6C3YNHNQL0&gtm=45je6c41v895822017za20ozb813350498zd813350498xf1&_p=1796725599523&_gaz=1&gcd=13l3l3l3l1l1&npa=0&dma=0&_eu=AAAAAGA&are=1&cid=1821287176.1796725600&frm=0&pscdl=noapi&rcb=6&sr=1920x1080&uaa=&uab=&uafvl=&uam=&uamb=0&uap=&uapv=&uaw=0&ul=en-gb&gaf=2&_s=1&tag_exp=115938466~115938468~119860443~120213116~120385423~124324574~124324582~124760741&sid=1796725600&sct=1&seg=0&dl=https%3A%2F%2Fwww.trig-ltd.com%2F&dt=Home%20-%20TRIG&en=page_view&_fv=1&_ss=1&tfd=5639",
+          "method": "POST",
+          "failureText": "net::ERR_ABORTED"
+        },
+        {
+          "url": "https://region1.google-analytics.com/g/collect?v=2&tid=G-0MQH5CZCH2&gtm=45je6c41v9110699242za20gxf1&_p=1796725599523&gcd=13l3l3l3l2l1&npa=0&dma=0&_eu=EBAI&are=1&cid=1821287176.1796725600&frm=0&ir=1&ngs=1&pscdl=noapi&rcb=6&sr=1920x1080&uaa=&uab=&uafvl=&uam=&uamb=0&uap=&uapv=&uaw=0&ul=en-gb&_s=1&tag_exp=115616985~115938466~115938468~119860443~120213116~120385423~124324574~124324582~124334916~124664541~124706729~124706737&dl=https%3A%2F%2Fwww.trig-ltd.com%2F&dt=Home%20-%20TRIG&sid=1796725600&sct=1&seg=0&en=page_view&_fv=1&_ss=1&_ee=1&gap.plf=5&tfd=5926",
+          "method": "POST",
+          "failureText": "net::ERR_ABORTED"
+        }
+      ],
+      "failedResponses": [
+        {
+          "url": "https://assets.investisdigital.com/native-tools/i18n/clients/TRIG/ticker/en-gb.json",
+          "status": 403,
+          "resourceType": "fetch"
+        },
+        {
+          "url": "https://assets.investisdigital.com/native-tools/i18n/clients/TRIG/ticker/en-gb.json",
+          "status": 403,
+          "resourceType": "fetch"
+        },
+        {
+          "url": "https://assets.investisdigital.com/native-tools/i18n/clients/TRIG/ticker/en-gb.json",
+          "status": 403,
+          "resourceType": "fetch"
+        }
+      ],
+      "consoleErrorCount": 3,
+      "pageErrorCount": 0,
+      "warningCount": 0,
+      "analysis": {
+        "status": "ok",
+        "downReason": "",
+        "resourceIssues": [],
+        "jsIssues": [],
+        "cspIssues": [],
+        "cookieBannerMissing": false,
+        "cookieBannerIsNew": false,
+        "noiseCount": 1,
+        "hasNewIssues": false
+      }
+    },
+    {
+      "name": "IRCP",
+      "url": "https://www.ircp.com/",
+      "finalUrl": "https://www.ircp.com/",
+      "title": "Home - InfraRed Capital Partners",
+      "mainStatus": 200,
+      "blocked": false,
+      "cookieBanner": {
+        "status": "shown",
+        "selectors": [
+          ".moove-gdpr-button-holder .moove-gdpr-infobar-allow-all"
+        ],
+        "selector": ".moove-gdpr-button-holder .moove-gdpr-infobar-allow-all",
+        "accepted": true,
+        "acceptMethod": "click"
+      },
+      "startedAt": "2026-12-08T10:26:18.506Z",
+      "finishedAt": "2026-12-08T10:26:52.560Z",
+      "navigationStatus": "ok",
+      "consoleMessages": [],
+      "pageErrors": [],
+      "failedRequests": [
+        {
+          "url": "https://region1.analytics.google.com/g/collect?v=2&tid=G-95716WTX87&gtm=45je6c70h2v898439610za20ozb76074695zd76074695xf1&_p=1796725599207&_gaz=1&gcd=13l3l3l3l1l1&npa=0&dma=0&_eu=AAAAAGA&are=1&cid=1846065465.1796725600&frm=0&pscdl=noapi&rcb=16&sr=1920x1080&uaa=&uab=&uafvl=&uam=&uamb=0&uap=&uapv=&uaw=0&ul=en-gb&gaf=2&_s=1&tag_exp=115616985~115938465~115938469~120213116~120385422~123785233~124324574~124324582&sid=1796725600&sct=1&seg=0&dl=https%3A%2F%2Fwww.ircp.com%2F&dt=Home%20-%20InfraRed%20Capital%20Partners&en=page_view&_fv=1&_nsi=1&_ss=1&gap.plf=5&tfd=6947",
+          "method": "POST",
+          "failureText": "net::ERR_ABORTED"
+        },
+        {
+          "url": "https://px.ads.linkedin.com/wa/?medium=fetch&fmt=g",
+          "method": "POST",
+          "failureText": "net::ERR_ABORTED"
+        },
+        {
+          "url": "https://www.google.com/recaptcha/api2/clr?k=6LdKXvUmAAAAALZ5rS39U1VS6sX7zg5oQ0MQei9K",
+          "method": "POST",
+          "failureText": "net::ERR_ABORTED"
+        },
+        {
+          "url": "https://www.google.com/recaptcha/api2/clr?k=6LdKXvUmAAAAALZ5rS39U1VS6sX7zg5oQ0MQei9K",
+          "method": "POST",
+          "failureText": "net::ERR_ABORTED"
+        },
+        {
+          "url": "https://www.google.com/recaptcha/api2/clr?k=6LdKXvUmAAAAALZ5rS39U1VS6sX7zg5oQ0MQei9K",
+          "method": "POST",
+          "failureText": "net::ERR_ABORTED"
+        }
+      ],
+      "failedResponses": [],
+      "consoleErrorCount": 0,
+      "pageErrorCount": 0,
+      "warningCount": 0,
+      "analysis": {
+        "status": "ok",
+        "downReason": "",
+        "resourceIssues": [],
+        "jsIssues": [],
+        "cspIssues": [],
+        "cookieBannerMissing": false,
+        "cookieBannerIsNew": false,
+        "noiseCount": 0,
+        "hasNewIssues": false
+      }
+    },
+    {
+      "name": "HWF Partners",
+      "url": "https://www.hwfpartners.com/",
+      "finalUrl": "https://www.hwfpartners.com/",
+      "title": "HWF Partners - Transactional Risk Insurance - HWF Partners",
+      "mainStatus": 200,
+      "blocked": false,
+      "cookieBanner": {
+        "status": "shown",
+        "selectors": [
+          ".moove-gdpr-button-holder .moove-gdpr-infobar-allow-all"
+        ],
+        "selector": ".moove-gdpr-button-holder .moove-gdpr-infobar-allow-all",
+        "accepted": true,
+        "acceptMethod": "click"
+      },
+      "startedAt": "2026-12-08T10:26:27.711Z",
+      "finishedAt": "2026-12-08T10:26:45.561Z",
+      "navigationStatus": "ok",
+      "consoleMessages": [],
+      "pageErrors": [],
+      "failedRequests": [
+        {
+          "url": "https://region1.google-analytics.com/g/collect?v=2&tid=G-CEQR2ZTK96&gtm=45je6c41v9103197734za20ozb9103179921zd9103179921xf1&_p=1796725595929&gcs=G100&gcd=13p3p3p3p5l1&npa=1&dma_cps=-&dma=0&are=1&cid=431439154.1796725597&frm=0&ngs=1&pscdl=denied&rcb=4&sr=1920x1080&uaa=&uab=&uafvl=&uam=&uamb=0&uap=&uapv=&uaw=0&ul=en-gb&_s=1&tag_exp=115938466~115938468~120032689~120213116~120385422~124324574~124324582&sid=1796725597&sct=1&seg=0&dl=https%3A%2F%2Fwww.hwfpartners.com%2F&dt=HWF%20Partners%20-%20Transactional%20Risk%20Insurance%20-%20HWF%20Partners&en=page_view&_fv=1&_nsi=1&_ss=1&tfd=9040",
+          "method": "POST",
+          "failureText": "net::ERR_ABORTED"
+        },
+        {
+          "url": "https://region1.google-analytics.com/g/collect?v=2&tid=G-CEQR2ZTK96&gtm=45je6c41v9103197734za20gzb9103179921zd9103179921xf1&_p=1796725595929&gcs=G101&gcd=13p3r3p3p5l1&npa=1&dma_cps=-&dma=0&_eu=AAAAAAQ&are=1&cid=431439154.1796725597&frm=0&ngs=1&pscdl=denied&rcb=4&sr=1920x1080&uaa=&uab=&uafvl=&uam=&uamb=0&uap=&uapv=&uaw=0&ul=en-gb&_s=2&tag_exp=115938466~115938468~120032689~120213116~120385422~124324574~124324582&sid=1796725597&sct=1&seg=0&dl=https%3A%2F%2Fwww.hwfpartners.com%2F&dt=HWF%20Partners%20-%20Transactional%20Risk%20Insurance%20-%20HWF%20Partners&en=user_engagement&ep.ga_temp_client_id=431439154.1796725597&_et=1756&tfd=15789",
+          "method": "POST",
+          "failureText": "net::ERR_ABORTED"
+        }
+      ],
+      "failedResponses": [],
+      "consoleErrorCount": 0,
+      "pageErrorCount": 0,
+      "warningCount": 0,
+      "analysis": {
+        "status": "ok",
+        "downReason": "",
+        "resourceIssues": [],
+        "jsIssues": [],
+        "cspIssues": [],
+        "cookieBannerMissing": false,
+        "cookieBannerIsNew": false,
+        "noiseCount": 0,
+        "hasNewIssues": false
+      }
+    },
+    {
+      "name": "Leathwaite",
+      "url": "https://www.leathwaite.com/",
+      "finalUrl": "https://www.leathwaite.com/",
+      "title": "Leathwaite: Executive Search and Interim Leadership Roles",
+      "mainStatus": 200,
+      "blocked": false,
+      "cookieBanner": {
+        "status": "shown",
+        "selectors": [
+          ".moove-gdpr-button-holder .moove-gdpr-infobar-allow-all"
+        ],
+        "selector": ".moove-gdpr-button-holder .moove-gdpr-infobar-allow-all",
+        "accepted": true,
+        "acceptMethod": "click"
+      },
+      "startedAt": "2026-12-08T10:26:51.421Z",
+      "finishedAt": "2026-12-08T10:27:06.192Z",
+      "navigationStatus": "ok",
+      "consoleMessages": [],
+      "pageErrors": [
+        {
+          "message": "Uncaught SyntaxError: Unexpected token ','",
+          "stack": "Error: Uncaught SyntaxError: Unexpected token ','",
+          "phase": "load"
+        },
+        {
+          "message": "Uncaught SyntaxError: Unexpected token ','",
+          "stack": "Error: Uncaught SyntaxError: Unexpected token ','",
+          "phase": "afterCookieAccept"
+        }
+      ],
+      "failedRequests": [
+        {
+          "url": "https://region1.analytics.google.com/g/collect?v=2&tid=G-GPG7LJFMMC&gtm=45je6c41v879249539za208zd879249539xf1&_p=1796725615146&_gaz=1&gcd=13l3l3l3l1l1&npa=0&dma=0&_eu=CAAAAGA&are=1&cid=1470963890.1796725616&frm=0&pscdl=noapi&rcb=6&sr=1920x1080&tt=internal&uaa=&uab=&uafvl=&uam=&uamb=0&uap=&uapv=&uaw=0&ul=en-gb&gaf=2&_s=1&tag_exp=115938465~115938469~120213116~120385422~124324574~124324582~124664543~124706730~124706738&sid=1796725615&sct=1&seg=0&dl=https%3A%2F%2Fwww.leathwaite.com%2F&dt=Leathwaite%3A%20Executive%20Search%20and%20Interim%20Leadership%20Roles&en=page_view&_fv=1&_nsi=1&_ss=1&_ee=1&tfd=4059",
+          "method": "POST",
+          "failureText": "net::ERR_ABORTED"
+        },
+        {
+          "url": "https://pagead2.googlesyndication.com/ccm/collect?rcb=17&frm=0&apvc=1&ae=g&en=page_view&dl=https%3A%2F%2Fwww.leathwaite.com&scrsrc=www.googletagmanager.com&rnd=1154731136.1796725616&navt=n&npa=1&ep.ads_data_redaction=1&_tu=CA&gtm=45He6c41v77656180za200zd77656180xeaxf1&gcs=G100&gcd=13m3m3m3m5l1&dma_cps=-&dma=0&tag_exp=115938465~115938469~119404697~120385423~123785232~124324574~124324582&tft=1796725615849&tfd=4139&fmt=8",
+          "method": "POST",
+          "failureText": "net::ERR_ABORTED"
+        },
+        {
+          "url": "https://www.google.com/ccm/collect?rcb=9&frm=0&apvc=1&ae=g&auid=27634589.1796725622&dt=Leathwaite%3A%20Executive%20Search%20and%20Interim%20Leadership%20Roles&en=page_view&dl=https%3A%2F%2Fwww.leathwaite.com%2F&scrsrc=www.googletagmanager.com&rnd=1782574000.1796725622&navt=r&npa=0&ep.ads_data_redaction=1&_tu=CA&gtm=45He6c41v77656180za200zd77656180xeaxf1&gcs=G111&gcd=13n3n3n3n5l1&dma=0&tag_exp=115938466~115938469~119860443~120385423~123322201~123785232~124324574~124324582~124689244&tft=1796725621824&tfd=4237&fmt=8",
+          "method": "POST",
+          "failureText": "net::ERR_ABORTED"
+        },
+        {
+          "url": "https://ad.doubleclick.net/ccm/s/collect?auid=27634589.1796725622&gtm=45He6c41v77656180za200zd77656180xeaxf1&fmt=8",
+          "method": "POST",
+          "failureText": "net::ERR_ABORTED"
+        }
+      ],
+      "failedResponses": [],
+      "consoleErrorCount": 0,
+      "pageErrorCount": 2,
+      "warningCount": 0,
+      "analysis": {
+        "status": "errors",
+        "downReason": "",
+        "resourceIssues": [],
+        "jsIssues": [
+          {
+            "text": "Uncaught SyntaxError: Unexpected token ','",
+            "location": "",
+            "source": "pageerror",
+            "count": 2,
+            "fingerprint": "https://www.leathwaite.com/|uncaught syntaxerror: unexpected token ','",
+            "isNew": false
+          }
+        ],
+        "cspIssues": [],
+        "cookieBannerMissing": false,
+        "cookieBannerIsNew": false,
+        "noiseCount": 0,
+        "hasNewIssues": false
+      }
+    },
+    {
+      "name": "Mecsia",
+      "url": "https://www.mecsia.com/",
+      "finalUrl": "https://www.mecsia.com/",
+      "title": "Home - Mecsia",
+      "mainStatus": 200,
+      "blocked": false,
+      "cookieBanner": {
+        "status": "shown",
+        "selectors": [
+          ".cmplz-btn.cmplz-accept"
+        ],
+        "selector": ".cmplz-btn.cmplz-accept",
+        "accepted": true,
+        "acceptMethod": "click"
+      },
+      "startedAt": "2026-12-08T10:26:50.949Z",
+      "finishedAt": "2026-12-08T10:27:06.498Z",
+      "navigationStatus": "ok",
+      "consoleMessages": [],
+      "pageErrors": [],
+      "failedRequests": [
+        {
+          "url": "https://region1.analytics.google.com/g/collect?v=2&tid=G-WH6QMWSKKQ&gtm=45je6c41v9101022674za20ozb9101004913zd9101004913xf1&_p=1796725612651&_gaz=1&gcd=13l3l3l3l1l1&npa=0&dma=0&_eu=AAAAAGA&are=1&cid=524770193.1796725614&frm=0&pscdl=noapi&rcb=3&sr=1920x1080&uaa=&uab=&uafvl=&uam=&uamb=0&uap=&uapv=&uaw=0&ul=en-gb&gaf=2&_s=1&tag_exp=115938466~115938469~119404696~120213116~120385422~123785233~124324574~124324582&sid=1796725613&sct=1&seg=0&dl=https%3A%2F%2Fwww.mecsia.com%2F&dt=Home%20-%20Mecsia&en=page_view&_fv=1&_nsi=1&_ss=1&tfd=2234",
+          "method": "POST",
+          "failureText": "net::ERR_ABORTED"
+        }
+      ],
+      "failedResponses": [],
+      "consoleErrorCount": 0,
+      "pageErrorCount": 0,
+      "warningCount": 0,
+      "analysis": {
+        "status": "ok",
+        "downReason": "",
+        "resourceIssues": [],
+        "jsIssues": [],
+        "cspIssues": [],
+        "cookieBannerMissing": false,
+        "cookieBannerIsNew": false,
+        "noiseCount": 0,
+        "hasNewIssues": false
+      }
+    },
+    {
+      "name": "One Network (US)",
+      "url": "https://us.one.network/",
+      "finalUrl": "https://us.one.network/",
+      "title": "Home - Causeway one.network",
+      "mainStatus": 200,
+      "blocked": false,
+      "cookieBanner": {
+        "status": "shown",
+        "selectors": [
+          "#ccc-notify-accept"
+        ],
+        "selector": "#ccc-notify-accept",
+        "accepted": true,
+        "acceptMethod": "click"
+      },
+      "startedAt": "2026-12-08T10:26:56.170Z",
+      "finishedAt": "2026-12-08T10:27:14.703Z",
+      "navigationStatus": "ok",
+      "consoleMessages": [],
+      "pageErrors": [],
+      "failedRequests": [
+        {
+          "url": "https://region1.analytics.google.com/g/collect?v=2&tid=G-HQR8QWGJ23&gtm=45je6c41v9129413798za20gxf1&_p=1796725618031&_gaz=1&gcd=13l3l3l3l2l1&npa=0&dma=0&_eu=EBAIACAC&are=1&cid=370809910.1796725621&frm=0&ibt=1&ir=1&ngs=1&pscdl=noapi&rcb=9&sr=1920x1080&uaa=&uab=&uafvl=&uam=&uamb=0&uap=&uapv=&uaw=0&ul=en-gb&_s=1&tag_exp=115938466~115938468~120213116~120385422~124324574~124324582~124664541~124706729~124706737&dl=https%3A%2F%2Fus.one.network%2F&dt=Home%20-%20Causeway%20one.network&sid=1796725621&sct=1&seg=0&en=Select&_fv=1&_ss=1&_ee=1&ep.event_category=Nav&ep.event_label=Contact&tfd=5130",
+          "method": "POST",
+          "failureText": "net::ERR_ABORTED"
+        },
+        {
+          "url": "https://www.google.com/ccm/collect?rcb=19&frm=0&apvc=1&ae=g&auid=2064172074.1796725623&dt=Home%20-%20Causeway%20one.network&en=page_view&dl=https%3A%2F%2Fus.one.network%2F&scrsrc=www.googletagmanager.com&rnd=1997889558.1796725624&navt=n&npa=0&ep.ads_data_redaction=0&gtm=45He6c41v890803345za200zd890803345xeaxf1&gcd=13l3l3l3l1l1&dma=0&tag_exp=115616986~115938466~115938469~120385423~123322201~124324574~124324582~124689246&tft=1796725623564&tfd=7146&fmt=8",
+          "method": "POST",
+          "failureText": "net::ERR_ABORTED"
+        },
+        {
+          "url": "https://ad.doubleclick.net/ccm/s/collect?auid=2064172074.1796725623&gtm=45He6c41v890803345za200zd890803345xeaxf1&fmt=8",
+          "method": "POST",
+          "failureText": "net::ERR_ABORTED"
+        },
+        {
+          "url": "https://www.google.com/rmkt/collect/528989334/?random=1796725624122&cv=11&fst=1796725624122&fmt=8&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be6c41z8d_AW-528989334za20ozb890803345zd890803345xecxf1&gcd=13l3l3l3l1l1&dma=0&tag_exp=115938466~115938468~120385423~123322201~124324574~124324582~124689245~124706730~124706738&u_w=1920&u_h=1080&url=https%3A%2F%2Fus.one.network%2F&rcb=17&frm=0&tiba=Home%20-%20Causeway%20one.network&hn=www.googleadservices.com&npa=0&pscdl=noapi&auid=113606656.1796725624&uaa=&uab=&uafvl=&uamb=0&uam=&uap=&uapv=&uaw=0&data=event%3Dgtag.config&ept=68&gcp=5",
+          "method": "POST",
+          "failureText": "net::ERR_ABORTED"
+        },
+        {
+          "url": "https://www.google.com/ccm/collect?rcb=17&frm=0&apvc=0&auid=113606656.1796725624&dt=Home%20-%20Causeway%20one.network&tid=AW-528989334&en=page_view&dl=https%3A%2F%2Fus.one.network%2F&scrsrc=www.googletagmanager.com&rnd=1997889558.1796725624&navt=n&npa=0&gtm=45be6c41z8d_AW-528989334za20ozb890803345zd890803345xecxf1&gcd=13l3l3l3l1l1&dma=0&tag_exp=115938466~115938468~120385423~123322201~124324574~124324582~124689245~124706730~124706738&tft=1796725624339&tfd=7921&tids=AW-528989334&fmt=8",
+          "method": "POST",
+          "failureText": "net::ERR_ABORTED"
+        },
+        {
+          "url": "https://px.ads.linkedin.com/wa/?medium=fetch&fmt=g",
+          "method": "POST",
+          "failureText": "net::ERR_ABORTED"
+        },
+        {
+          "url": "https://www.google.co.uk/pagead/1p-conversion/528989334/?random=158924254&cv=11&fst=1796725624305&fmt=8&bg=ffffff&guid=ON&async=1&en=conversion&gtm=45be6c41z8890803345za20gzb890803345zd890803345xeaxf1&gcd=13l3l3l3l1l1&dma=0&tag_exp=115938466~115938468~120385423~123322201~124324574~124324582~124689245~124706730~124706738&u_w=1920&u_h=1080&url=https%3A%2F%2Fus.one.network%2F&rcb=17&label=s8tbCMTP5-gBEPb51-QB&capi=1&frm=0&tiba=Home%20-%20Causeway%20one.network&value=0&hn=www.googleadservices.com&npa=0&pscdl=noapi&auid=113606656.1796725624&uaa=&uab=&uafvl=&uamb=0&uam=&uap=&uapv=&uaw=0&_tu=CA&gcl_ctr=2~0~0~0&category=acrcp_v1_512&ept=5&ct_cookie_present=false&crd=CLTesQII8t-xAgit4bECCK_hsQIIobixAgixwbECCLDBsQIIscOxAgiKxbECCMLJsQII1-ixAgi0xrECCOHTsQII4POxAgiH27ECCNPFsQII68yxAgjtzrECCNXPsQIIivKxAgj02rECCOLqsQII6O6xAgi48rECCJLrsQII-eqxAgic9LECCJfUsQIIyduxAgim3bECCLDesQIIgNuxAgjN4bECSgd0cmlnZ2VyWgMKAQFiAwoBAw&cerd=Chi5674top2_Lcyjvy2-pb8txq2_Lfeuvy0&fsk=ChAIgPLe2AYQ6faxtsH9maAgEiwAg3cbj0JZdfONsLz5r220jFLEkiZ5BptjnMd6cR3-06zKCgyD3sDCwxwBZBoCvjs&is_vtc=1&cid=CAQSUACiCjh1Mfdw0BUYEnitdubKVNKOCAl8I4UlVp_RNTDtxLmBR81RnKHp0MrR-9aWpYG7EdqieJLI1lwqBmZHTG_pudeUuMXZ9U9TOR_HCV8V&eitems=ChEIgPLe2AYQu8O23qK0gcCqARIdAGdkg5TiVqFPXWgCrXrxpvA-Y8P0Q4x6pvkhb_4&random=2989637393&ipr=y&pscrd=IhMIh5vvxMzDmAMVmwHrBB3tSC8eOhdodHRwczovL3VzLm9uZS5uZXR3b3JrL0JYQ2hFSWdQTGUyQVlRODRLdzFZUGNqLWZpQVJJdEFMSUctbTl4TUdiZHhwSmN0dXVqT1NiSTNudV96RnZLUDViYkxucVp3RlFpcVEtRXNwUEs1QzVEd2RHYnoMCAliCAgAEAAYACAA",
+          "method": "GET",
+          "failureText": "net::ERR_ABORTED"
+        },
+        {
+          "url": "https://www.google.co.uk/pagead/1p-conversion/528989334/?random=1228892817&cv=11&fst=1796725624316&fmt=8&bg=ffffff&guid=ON&async=1&en=conversion&gtm=45be6c41z8890803345za20gzb890803345zd890803345xeaxf1&gcd=13l3l3l3l1l1&dma=0&tag_exp=115938466~115938468~120385423~123322201~124324574~124324582~124689245~124706730~124706738&u_w=1920&u_h=1080&url=https%3A%2F%2Fus.one.network%2F&rcb=17&label=sIGjCLPPke4BEJb5nvwB&capi=1&frm=0&tiba=Home%20-%20Causeway%20one.network&value=0&hn=www.googleadservices.com&npa=0&pscdl=noapi&auid=113606656.1796725624&uaa=&uab=&uafvl=&uamb=0&uam=&uap=&uapv=&uaw=0&_tu=CA&gcl_ctr=3~0~0~0&category=acrcp_v1_512&ept=5&ct_cookie_present=false&crd=CLTesQII8t-xAgit4bECCK_hsQIIobixAgixwbECCLDBsQIIscOxAgiKxbECCMLJsQII1-ixAgi0xrECCOHTsQIIh9uxAgjTxbECCOvMsQII7c6xAgjVz7ECCIrysQII9NqxAgji6rECCOjusQIIuPKxAgiS67ECCPnqsQIInPSxAgiX1LECCMnbsQIIpt2xAgiw3rECCIDbsQIIzeGxAkowbm90LW5hdmlnYXRpb24tc291cmNlLCBub3QtZXZlbnQtc291cmNlLCB0cmlnZ2VyWgMKAQFiAwoBAw&cerd=ChC5674top2_Lb-lvy3Grb8t&fsk=ChAIgPLe2AYQ6faxtsH9maAgEiwAg3cbj6TSHT4hVqiJob7QfVvOGLAk4dSyepdB_nIN7Sm8xmk6rv1JXV5mUxoCbuE&is_vtc=1&cid=CAQSUACiCjh15lOi1u3Gyjo6RbGPyjgkK5lsyKPWS_qtwMWqQTYP4FyLbhS50wDLjZ2BbZyFjsW2ugJXW8hBeNwR0MtFRBzFh0H3yainvOUQfIPQ&eitems=ChEIgPLe2AYQu8O23qK0gcCqARIdAGdkg5SP_QKj06Ut72SoftsMvILMzXNmbF-vQZ4&random=1437958423&ipr=y&pscrd=IhMIio_vxMzDmAMVUHv_Ax3VFSRlOhdodHRwczovL3VzLm9uZS5uZXR3b3JrL0JYQ2hFSWdQTGUyQVlRODRLdzFZUGNqLWZpQVJJdEFMSUctbTg2QW4xaWtLU21oQjY5Y3kzbHp5STRXeUpvSm5RbHZMVkJEVjVhTDJRTHUyX3FrTTg2RnNIRXoMCAliCAgAEAAYACAA",
+          "method": "GET",
+          "failureText": "net::ERR_ABORTED"
+        },
+        {
+          "url": "https://www.google.co.uk/pagead/1p-conversion/528989334/?random=1818556269&cv=11&fst=1796725624287&fmt=8&bg=ffffff&guid=ON&async=1&en=conversion&gtm=45be6c41z8890803345za20gzb890803345zd890803345xeaxf1&gcd=13l3l3l3l1l1&dma=0&tag_exp=115938466~115938468~120385423~123322201~124324574~124324582~124689245~124706730~124706738&u_w=1920&u_h=1080&url=https%3A%2F%2Fus.one.network%2F&rcb=17&label=s8tbCMTP5-gBEPb51-QB&capi=1&frm=0&tiba=Home%20-%20Causeway%20one.network&value=0&hn=www.googleadservices.com&npa=0&pscdl=noapi&auid=113606656.1796725624&uaa=&uab=&uafvl=&uamb=0&uam=&uap=&uapv=&uaw=0&_tu=CA&gcl_ctr=1~0~0~0&category=acrcp_v1_512&ept=5&ct_cookie_present=false&crd=CLTesQII8t-xAgit4bECCK_hsQIIobixAgixwbECCLDBsQIIscOxAgiKxbECCMLJsQII1-ixAgi0xrECCOHTsQII4POxAgiH27ECCNPFsQII68yxAgjtzrECCNXPsQIIivKxAgj02rECCOLqsQII6O6xAgi48rECCJLrsQII-eqxAgic9LECCJfUsQIIyduxAgim3bECCLDesQIIgNuxAgjN4bECShl0cmlnZ2VyPW5hdmlnYXRpb24tc291cmNlWgMKAQFiAwoBAw&cerd=ChzI7L4toZ2_Lcujvy2_pb8txq2_LYu8vy2qvL8t&fsk=ChAIgPLe2AYQ6faxtsH9maAgEiwAg3cbj7dNgiV--S2ngb0Br9n-PjUNbT7hcBLP5S9Yry9rkz3E2qqQnFo7dBoCABE&is_vtc=1&cid=CAQSUACiCjh11nKOsA3RirvZa8uuwM8Ha4X-AxiHJLvDaHr0TlFt7Y0u_H_2n_-w-Nqk86tjY3sF_8NVeBJmdwWPZ_vL0zAhlxZCRl-PnqPB1rV0&eitems=ChEIgPLe2AYQu8O23qK0gcCqARIdAGdkg5SaRwvToVBe8viEGm5Cm7tCXL5Z_Y7SFzw&random=571440142&ipr=y&pscrd=IhMI0ZDvxMzDmAMV-gvrBB3MjhAiOhdodHRwczovL3VzLm9uZS5uZXR3b3JrL0JYQ2hFSWdQTGUyQVlRODRLdzFZUGNqLWZpQVJJdEFMSUctbV9Ld2pfcm1qRi1QY25SUmNxZHY2SjBlQ2psaWQwRktlOWNVUEJ3TDlTNkhiU0JpZm5WNEpHRHoMCAliCAgAEAAYACAA",
+          "method": "GET",
+          "failureText": "net::ERR_ABORTED"
+        },
+        {
+          "url": "https://region1.analytics.google.com/g/collect?v=2&tid=G-HQR8QWGJ23&gtm=45je6c41v9129413798za20gxf1&_p=1796725618031&gcd=13l3l3l3l2l1&npa=0&dma=0&_eu=EBAIACQC&are=1&cid=370809910.1796725621&frm=0&ibt=1&ir=1&ngs=1&pscdl=noapi&rcb=9&sr=1920x1080&uaa=&uab=&uafvl=&uam=&uamb=0&uap=&uapv=&uaw=0&ul=en-gb&tag_exp=115938466~115938468~120213116~120385422~124324574~124324582~124664541~124706729~124706737&dl=https%3A%2F%2Fus.one.network%2F&dt=Home%20-%20Causeway%20one.network&sid=1796725621&sct=1&seg=1&_s=2&tfd=10444",
+          "method": "POST",
+          "failureText": "net::ERR_ABORTED"
+        },
+        {
+          "url": "https://www.google.com/ccm/collect?rcb=6&frm=0&apvc=0&auid=113606656.1796725624&dt=Home%20-%20Causeway%20one.network&tid=AW-845527072&en=page_view&dl=https%3A%2F%2Fus.one.network%2F&scrsrc=www.googletagmanager.com&rnd=1997889558.1796725624&navt=n&npa=0&did=dZTQ1Zm&gdid=dZTQ1Zm&gtm=45be6c41v9167739204za208zb890803345zd890803345xecxf1&gcd=13l3l3l3l1l1&dma=0&tag_exp=115616986~115938466~115938468~120213116~120385423~123322201~123785234~124324574~124324582~124334916~124706729~124706737&tft=1796725626838&tfd=10420&tids=AW-845527072&fmt=8",
+          "method": "POST",
+          "failureText": "net::ERR_ABORTED"
+        },
+        {
+          "url": "https://www.google.com/rmkt/collect/845527072/?random=1796725626730&cv=11&fst=1796725626730&fmt=8&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be6c41v9167739204za208zb890803345zd890803345xecxf1&gcd=13l3l3l3l1l1&dma=0&tag_exp=115616986~115938466~115938468~120213116~120385423~123322201~123785234~124324574~124324582~124334916~124706729~124706737&u_w=1920&u_h=1080&url=https%3A%2F%2Fus.one.network%2F&rcb=6&frm=0&tiba=Home%20-%20Causeway%20one.network&did=dZTQ1Zm&gdid=dZTQ1Zm&hn=www.googleadservices.com&npa=0&pscdl=noapi&auid=113606656.1796725624&uaa=&uab=&uafvl=&uamb=0&uam=&uap=&uapv=&uaw=0&data=event%3Dgtag.config&ept=68&gcp=5",
+          "method": "POST",
+          "failureText": "net::ERR_ABORTED"
+        }
+      ],
+      "failedResponses": [],
+      "consoleErrorCount": 0,
+      "pageErrorCount": 0,
+      "warningCount": 0,
+      "analysis": {
+        "status": "ok",
+        "downReason": "",
+        "resourceIssues": [],
+        "jsIssues": [],
+        "cspIssues": [],
+        "cookieBannerMissing": false,
+        "cookieBannerIsNew": false,
+        "noiseCount": 0,
+        "hasNewIssues": false
+      }
+    },
+    {
+      "name": "Xiatech",
+      "url": "https://www.xiatech.io/",
+      "finalUrl": "https://www.xiatech.io/",
+      "title": "Xfuze: The Agentic Orchestration Platform | Xiatech",
+      "mainStatus": 200,
+      "blocked": false,
+      "cookieBanner": {
+        "status": "shown",
+        "selectors": [
+          ".xt-cookie .xt-cookie-btn.is-accept"
+        ],
+        "selector": ".xt-cookie .xt-cookie-btn.is-accept",
+        "accepted": true,
+        "acceptMethod": "click"
+      },
+      "startedAt": "2026-12-08T10:26:56.444Z",
+      "finishedAt": "2026-12-08T10:27:11.335Z",
+      "navigationStatus": "ok",
+      "consoleMessages": [],
+      "pageErrors": [],
+      "failedRequests": [
+        {
+          "url": "https://region1.google-analytics.com/g/collect?v=2&tid=G-JEZP2BM8HB&gtm=45je6c41h1v9107819081za208zd9107819081xf1&_p=1796725618107&gcs=G100&gcd=13p3p3p3p5l1&npa=1&dma_cps=-&dma=0&_eu=AAAAAGA&are=1&cid=1118915657.1796725620&frm=0&pscdl=denied&rcb=11&sr=1920x1080&uaa=&uab=&uafvl=&uam=&uamb=0&uap=&uapv=&uaw=0&ul=en-gb&gaf=2&_s=1&tag_exp=115616986~115938466~115938468~120213116~120385423~121049589~124324574~124324582~124706729~124706737&sid=1796725619&sct=1&seg=0&dl=https%3A%2F%2Fwww.xiatech.io%2F&dt=Xfuze%3A%20The%20Agentic%20Orchestration%20Platform%20%7C%20Xiatech&en=page_view&_fv=1&_nsi=1&_ss=1&_ee=1&tfd=3483",
+          "method": "POST",
+          "failureText": "net::ERR_ABORTED"
+        },
+        {
+          "url": "https://px.ads.linkedin.com/wa/?medium=fetch&fmt=g",
+          "method": "POST",
+          "failureText": "net::ERR_ABORTED"
+        },
+        {
+          "url": "https://region1.google-analytics.com/g/collect?v=2&tid=G-JEZP2BM8HB&gtm=45je6c41h1v9107819081za200zd9107819081xf1&_p=1796725618107&gcs=G101&gcd=13p3r3p3p5l1&npa=1&dma_cps=-&dma=0&_eu=AAAAAGQ&are=1&cid=1118915657.1796725620&frm=0&pscdl=denied&rcb=11&sr=1920x1080&uaa=&uab=&uafvl=&uam=&uamb=0&uap=&uapv=&uaw=0&ul=en-gb&gaf=2&_s=2&tag_exp=115616986~115938466~115938468~120213116~120385423~121049589~124324574~124324582~124706729~124706737&sid=1796725619&sct=1&seg=0&dl=https%3A%2F%2Fwww.xiatech.io%2F&dt=Xfuze%3A%20The%20Agentic%20Orchestration%20Platform%20%7C%20Xiatech&en=user_engagement&ep.ga_temp_client_id=1118915657.1796725620&_et=649&tfd=9164",
+          "method": "POST",
+          "failureText": "net::ERR_ABORTED"
+        }
+      ],
+      "failedResponses": [],
+      "consoleErrorCount": 0,
+      "pageErrorCount": 0,
+      "warningCount": 0,
+      "analysis": {
+        "status": "ok",
+        "downReason": "",
+        "resourceIssues": [],
+        "jsIssues": [],
+        "cspIssues": [],
+        "cookieBannerMissing": false,
+        "cookieBannerIsNew": false,
+        "noiseCount": 0,
+        "hasNewIssues": false
+      }
+    },
+    {
+      "name": "Harrison Catering",
+      "url": "https://www.harrisoncatering.co.uk/",
+      "finalUrl": "https://www.harrisoncatering.co.uk/",
+      "title": "Just a moment...",
+      "mainStatus": 403,
+      "blocked": true,
+      "cookieBanner": {
+        "status": "unknown",
+        "selectors": [
+          ".moove-gdpr-button-holder .moove-gdpr-infobar-allow-all"
+        ],
+        "accepted": false
+      },
+      "startedAt": "2026-12-08T10:27:11.891Z",
+      "finishedAt": "2026-12-08T10:27:20.465Z",
+      "navigationStatus": "ok",
+      "consoleMessages": [
+        {
+          "type": "error",
+          "text": "Failed to load resource: the server responded with a status of 403 ()",
+          "location": "https://www.harrisoncatering.co.uk/:0:0",
+          "phase": "load"
+        },
+        {
+          "type": "error",
+          "text": "Failed to load resource: the server responded with a status of 403 ()",
+          "location": "https://www.harrisoncatering.co.uk/wp-content/uploads/2023/10/cropped-favicon-2-32x32.png:0:0",
+          "phase": "load"
+        },
+        {
+          "type": "error",
+          "text": "Failed to load resource: the server responded with a status of 403 ()",
+          "location": "https://www.harrisoncatering.co.uk/wp-content/uploads/2023/10/cropped-favicon-2-32x32.png:0:0",
+          "phase": "load"
+        }
+      ],
+      "pageErrors": [],
+      "failedRequests": [
+        {
+          "url": "https://www.harrisoncatering.co.uk/cdn-cgi/challenge-platform/h/g/fo/3222338627:1796722513:y96LHq67IT9Lxsx2BVY61bIQP20pwsq0zJ4emZYXt6Q/a66b13825bceea68/Cm34NJHzoEHlxqI-kRNRP3LGlbsOm9BNtTiU8YsbQeotQjxHz76tJAfDyULwaLViai8BOAnI0c8tu6ExgU41G-fsTblj4i6mk0JWcbxeIIY1UebAZv9T7xBR1dbOE1oM4w",
+          "method": "POST",
+          "failureText": "net::ERR_ABORTED"
+        },
+        {
+          "url": "https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/turnstile/f/av0/rch/1kahh/0x4AAAAAAADnPIDROrmt1Wwj/dark/fbE/new/normal?lang=auto",
+          "method": "GET",
+          "failureText": "net::ERR_ABORTED"
+        }
+      ],
+      "failedResponses": [
+        {
+          "url": "https://www.harrisoncatering.co.uk/",
+          "status": 403,
+          "resourceType": "document"
+        },
+        {
+          "url": "https://www.harrisoncatering.co.uk/wp-content/uploads/2023/10/cropped-favicon-2-32x32.png",
+          "status": 403,
+          "resourceType": "image"
+        },
+        {
+          "url": "https://www.harrisoncatering.co.uk/wp-content/uploads/2023/10/cropped-favicon-2-32x32.png",
+          "status": 403,
+          "resourceType": "other"
+        }
+      ],
+      "consoleErrorCount": 3,
+      "pageErrorCount": 0,
+      "warningCount": 0,
+      "analysis": {
+        "status": "blocked",
+        "downReason": "",
+        "resourceIssues": [
+          {
+            "url": "https://www.harrisoncatering.co.uk/",
+            "detail": "HTTP 403 (access denied — possibly bot protection on this file)",
+            "fingerprint": "https://www.harrisoncatering.co.uk/|https://www.harrisoncatering.co.uk/",
+            "isNew": false
+          },
+          {
+            "url": "https://www.harrisoncatering.co.uk/wp-content/uploads/2023/10/cropped-favicon-2-32x32.png",
+            "detail": "HTTP 403 (access denied — possibly bot protection on this file)",
+            "fingerprint": "https://www.harrisoncatering.co.uk/|https://www.harrisoncatering.co.uk/wp-content/uploads/#/#/cropped-favicon-#-#x#.png",
+            "isNew": false
+          }
+        ],
+        "jsIssues": [],
+        "cspIssues": [],
+        "cookieBannerMissing": false,
+        "cookieBannerIsNew": false,
+        "noiseCount": 0,
+        "hasNewIssues": false
+      }
+    },
+    {
+      "name": "Geoffrey Harrison Foundation",
+      "url": "https://www.geoffreyharrisonfoundation.org.uk/",
+      "finalUrl": "https://www.geoffreyharrisonfoundation.org.uk/",
+      "title": "Home - Geoffrey Harrison Foundation",
+      "mainStatus": 200,
+      "blocked": false,
+      "cookieBanner": {
+        "status": "shown",
+        "selectors": [
+          ".moove-gdpr-button-holder .moove-gdpr-infobar-allow-all"
+        ],
+        "selector": ".moove-gdpr-button-holder .moove-gdpr-infobar-allow-all",
+        "accepted": true,
+        "acceptMethod": "click"
+      },
+      "startedAt": "2026-12-08T10:27:11.651Z",
+      "finishedAt": "2026-12-08T10:27:23.735Z",
+      "navigationStatus": "ok",
+      "consoleMessages": [],
+      "pageErrors": [],
+      "failedRequests": [
+        {
+          "url": "https://region1.google-analytics.com/g/collect?v=2&tid=G-8FJPFWPCV6&gtm=45je6c41v9112568566za20gxf1&_p=1796725635605&gcd=13l3l3l3l2l1&npa=0&dma=0&_eu=ABAI&are=1&cid=1844080701.1796725636&frm=0&ngs=1&pscdl=noapi&rcb=12&sr=1920x1080&uaa=&uab=&uafvl=&uam=&uamb=0&uap=&uapv=&uaw=0&ul=en-gb&_s=1&tag_exp=115616985~115938466~115938468~120213116~120385423~124324574~124324582~124664541~124706729~124706737&dl=https%3A%2F%2Fwww.geoffreyharrisonfoundation.org.uk%2F&dt=Home%20-%20Geoffrey%20Harrison%20Foundation&sid=1796725636&sct=1&seg=0&en=page_view&_fv=1&_ss=1&_ee=1&gap.plf=5&tfd=4651",
+          "method": "POST",
+          "failureText": "net::ERR_ABORTED"
+        }
+      ],
+      "failedResponses": [],
+      "consoleErrorCount": 0,
+      "pageErrorCount": 0,
+      "warningCount": 0,
+      "analysis": {
+        "status": "ok",
+        "downReason": "",
+        "resourceIssues": [],
+        "jsIssues": [],
+        "cspIssues": [],
+        "cookieBannerMissing": false,
+        "cookieBannerIsNew": false,
+        "noiseCount": 0,
+        "hasNewIssues": false
+      }
+    },
+    {
+      "name": "Kani Payments",
+      "url": "https://kanipayments.com/",
+      "finalUrl": "https://kanipayments.com/",
+      "title": "Kani | Reconciliation, Reporting & Compliance for Payments",
+      "mainStatus": 200,
+      "blocked": false,
+      "cookieBanner": {
+        "status": "shown",
+        "selectors": [
+          ".cmplz-btn.cmplz-accept"
+        ],
+        "selector": ".cmplz-btn.cmplz-accept",
+        "accepted": true,
+        "acceptMethod": "click"
+      },
+      "startedAt": "2026-12-08T10:27:14.376Z",
+      "finishedAt": "2026-12-08T10:27:25.596Z",
+      "navigationStatus": "ok",
+      "consoleMessages": [],
+      "pageErrors": [],
+      "failedRequests": [
+        {
+          "url": "https://region1.google-analytics.com/g/collect?v=2&tid=G-V09D09RZXZ&gtm=45He6c41v9208710625za208zd9208710625xf1&_p=1796725634997&gcs=G100&gcd=13q3q3q3q5l1&npa=1&dma_cps=-&dma=0&ecid=531377926&_eu=AAAAAGAC&are=1&cid=235751170.1796725636&frm=0&pscdl=denied&rcb=11&sr=1920x1080&uaa=&uab=&uafvl=&uam=&uamb=0&uap=&uapv=&uaw=0&ul=en-gb&gaf=2&_s=1&tag_exp=115938465~115938469~120385422~121049589~123785233~124324574~124324582&sid=1796725636&sct=1&seg=0&dl=https%3A%2F%2Fkanipayments.com%2F&dt=Kani%20%7C%20Reconciliation%2C%20Reporting%20%26%20Compliance%20for%20Payments&en=page_view&_fv=1&_nsi=1&_ss=1&tfd=1558",
+          "method": "POST",
+          "failureText": "net::ERR_ABORTED"
+        },
+        {
+          "url": "https://region1.analytics.google.com/g/collect?v=2&tid=G-V09D09RZXZ&gtm=45He6c41v9208710625za200zd9208710625xf1&_p=1796725634997&_gaz=1&gcs=G111&gcu=1&gcd=13r3r3r3r5l1&npa=0&dma=0&ecid=531377926&_eu=AAAAAGQC&are=1&cid=235751170.1796725636&frm=0&gcut=3&pscdl=noapi&rcb=11&sr=1920x1080&uaa=&uab=&uafvl=&uam=&uamb=0&uap=&uapv=&uaw=0&ul=en-gb&gaf=2&_s=2&tag_exp=115938465~115938469~120385422~121049589~123785233~124324574~124324582&sid=1796725636&sct=1&seg=0&dl=https%3A%2F%2Fkanipayments.com%2F&dt=Kani%20%7C%20Reconciliation%2C%20Reporting%20%26%20Compliance%20for%20Payments&en=user_engagement&ep.ga_temp_client_id=235751170.1796725636&ep.ga_temp_ecid=531377926&_et=2419&tfd=3983",
+          "method": "POST",
+          "failureText": "net::ERR_ABORTED"
+        }
+      ],
+      "failedResponses": [],
+      "consoleErrorCount": 0,
+      "pageErrorCount": 0,
+      "warningCount": 0,
+      "analysis": {
+        "status": "ok",
+        "downReason": "",
+        "resourceIssues": [],
+        "jsIssues": [],
+        "cspIssues": [],
+        "cookieBannerMissing": false,
+        "cookieBannerIsNew": false,
+        "noiseCount": 0,
+        "hasNewIssues": false
+      }
+    },
+    {
+      "name": "Tyrus Capital",
+      "url": "https://www.tyruscap.com/",
+      "finalUrl": "https://www.tyruscap.com/",
+      "title": "Home - Tyrus",
+      "mainStatus": 200,
+      "blocked": false,
+      "cookieBanner": {
+        "status": "shown",
+        "selectors": [
+          ".cmplz-btn.cmplz-accept"
+        ],
+        "selector": ".cmplz-btn.cmplz-accept",
+        "accepted": true,
+        "acceptMethod": "click"
+      },
+      "startedAt": "2026-12-08T10:27:18.274Z",
+      "finishedAt": "2026-12-08T10:27:33.370Z",
+      "navigationStatus": "ok",
+      "consoleMessages": [],
+      "pageErrors": [],
+      "failedRequests": [
+        {
+          "url": "https://region1.google-analytics.com/g/collect?v=2&tid=G-DM4J27W8EY&gtm=45je6c41v9131586015za208zd9131586015xf1&_p=1796725640124&gcd=13l3l3l3l1l1&npa=0&dma=0&_eu=EA&are=1&cid=2543697.1796725641&frm=0&ir=1&ngs=1&pscdl=noapi&rcb=8&sr=1920x1080&uaa=&uab=&uafvl=&uam=&uamb=0&uap=&uapv=&uaw=0&ul=en-gb&_s=1&tag_exp=115938465~115938468~120213116~120385423~123785233~124324574~124324582~124689246&sid=1796725640&sct=1&seg=0&dl=https%3A%2F%2Fwww.tyruscap.com%2F&dt=Home%20-%20Tyrus&_tu=QA&en=page_view&_fv=1&_nsi=1&_ss=1&_ee=1&tfd=2135",
+          "method": "POST",
+          "failureText": "net::ERR_ABORTED"
+        },
+        {
+          "url": "https://brunhild.challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/i/a66b13af9824f7f1/CvqEco5ABgA1NBDdtKNNXS2iY2ZSATX7O96yxUUhGrxBCLERf9BAWg5D5Luioj_dYUY_smkIMf97Ocg91-qknUBYbZADB3UXDVCS9JECI53Nbvc8dDTMmgcXEva3iIsgxg",
+          "method": "GET",
+          "failureText": "net::ERR_NAME_NOT_RESOLVED"
+        },
+        {
+          "url": "data:,",
+          "method": "GET",
+          "failureText": "net::ERR_ABORTED"
+        }
+      ],
+      "failedResponses": [
+        {
+          "url": "https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/pat/a66b13af9824f7f1/1796725641322/029bcd91938ec5b73d3499978d6def018248abdc20880b97ff13b0fe64c285bb/CvbsNA8zQchKEyxHS9xQJic8CtX2B84FSUCUgvuJeV-bIsCKemficHFH63vgKeBnfrmfblhuzQGJKGmcbkDElO1-UqHQgcItHt1gG426A3hJswcjpM1Dg9_hjh_BF7xfLSsdAIfNFpyG7U3fSyxmU-lV-l00j1Xw2iyXUjG4UA192J9C8Zm5SUMMddpngHeekKw1C5Dst9S82TSf_6VIghcXOUt-qSvhwmE0y5m2mCphiFLMBvJyGl1SBIJrE6fxpGnWPaaW3pL8hsAN9JkkPcF-vTZoRk2qPlXo1Op-mi4wS4AlxJlDkODDHFnViyiLmvA5PI6uj7JnISkamXFGe6TGz7z2Az8Urxtf-UZvphmpLe4lrWMRhw3UCGCpCQot2LGUQE4Aoe7grs6ASiPioQvZJoc8-I1dqIrVC9nwT1at1y6S6Bbmov36ryVlQMRdNel9news7EofB6fpTje5j36__2LbqX8e9f0PQHgf2sqznc1Nb9R4OeUvg9W10ku-HaRydI9DBol8oIJhRJRZ0b8uTxFPgffcwXuI3XhyRYam6Q1aXRrKHt1d45LA5o5l5uPOBMspz9yd4Z0-FFIeFu7dbpIzZYEH_lRk50CX6gwhxeA0C9H_DV-ijZQZ-OQyBvwRR6mPN76mDSE",
+          "status": 401,
+          "resourceType": "fetch"
+        }
+      ],
+      "consoleErrorCount": 0,
+      "pageErrorCount": 0,
+      "warningCount": 0,
+      "analysis": {
+        "status": "ok",
+        "downReason": "",
+        "resourceIssues": [],
+        "jsIssues": [],
+        "cspIssues": [],
+        "cookieBannerMissing": false,
+        "cookieBannerIsNew": false,
+        "noiseCount": 2,
+        "hasNewIssues": false
+      }
+    },
+    {
+      "name": "Cubic3",
+      "url": "https://www.cubic3.com/",
+      "finalUrl": "https://www.cubic3.com/",
+      "title": "",
+      "mainStatus": null,
+      "blocked": false,
+      "cookieBanner": {
+        "status": "unknown",
+        "selectors": [
+          ".moove-gdpr-button-holder .moove-gdpr-infobar-allow-all"
+        ],
+        "accepted": false
+      },
+      "startedAt": "2026-12-08T10:27:23.126Z",
+      "finishedAt": "2026-12-08T10:27:31.480Z",
+      "navigationStatus": "failed",
+      "consoleMessages": [],
+      "pageErrors": [
+        {
+          "message": "Navigation failed: Navigating frame was detached",
+          "stack": "Error: Navigating frame was detached\n    at <instance_members_initializer> (/Users/tomroper/console-error-bot/node_modules/puppeteer-core/lib/cjs/puppeteer/cdp/LifecycleWatcher.js:36:14)\n    at new LifecycleWatcher (/Users/tomroper/console-error-bot/node_modules/puppeteer-core/lib/cjs/puppeteer/cdp/LifecycleWatcher.js:40:16)\n    at CdpFrame.goto (/Users/tomroper/console-error-bot/node_modules/puppeteer-core/lib/cjs/puppeteer/cdp/Frame.js:151:29)\n    at CdpFrame.<anonymous> (/Users/tomroper/console-error-bot/node_modules/puppeteer-core/lib/cjs/puppeteer/util/decorators.js:109:27)\n    at CdpPage.goto (/Users/tomroper/console-error-bot/node_modules/puppeteer-core/lib/cjs/puppeteer/api/Page.js:580:43)\n    at checkSiteInSession (/Users/tomroper/console-error-bot/src/index.js:236:33)\n    at async checkSite (/Users/tomroper/console-error-bot/src/index.js:140:12)\n    at async lane (/Users/tomroper/console-error-bot/src/index.js:388:24)\n    at async Promise.all (index 0)\n    at async runPool (/Users/tomroper/console-error-bot/src/index.js:393:3)"
+        }
+      ],
+      "failedRequests": [
+        {
+          "url": "https://www.cubic3.com/wp-content/uploads/2024/10/4827_Cubic_Homepage_v03_1080p_6000k.mp4",
+          "method": "GET",
+          "failureText": "net::ERR_ABORTED"
+        },
+        {
+          "url": "https://pagead2.googlesyndication.com/ccm/collect?rcb=6&frm=0&apvc=1&ae=g&en=page_view&dl=https%3A%2F%2Fwww.cubic3.com%2F&scrsrc=www.googletagmanager.com&rnd=1122013381.1796725646&navt=n&npa=1&ep.ads_data_redaction=0&gtm=45He6c41v9209626381za200zd9209626381xeaxf1&gcs=G100&gcd=13p3p3p3p5l1&dma_cps=-&dma=0&tag_exp=115616986~115938466~115938469~120385422~124324574~124324582~124706730~124706738&tft=1796725646269&tfd=2875&fmt=8",
+          "method": "POST",
+          "failureText": "net::ERR_ABORTED"
+        },
+        {
+          "url": "https://pagead2.googlesyndication.com/ccm/collect?rcb=7&frm=0&apvc=0&tid=AW-339688462&en=page_view&dl=https%3A%2F%2Fwww.cubic3.com%2F&scrsrc=www.googletagmanager.com&rnd=1122013381.1796725646&navt=n&npa=1&gtm=45be6c41v9216893869za20ozb9209626381zd9209626381xecxf1&gcs=G100&gcd=13p3p3p3p5l1&dma_cps=-&dma=0&tag_exp=115938466~115938468~120213116~120385423~124324574~124324582~124334914&tft=1796725647106&tfd=3711&tids=AW-339688462&fmt=8",
+          "method": "POST",
+          "failureText": "net::ERR_ABORTED"
+        },
+        {
+          "url": "https://region1.google-analytics.com/g/collect?v=2&tid=G-2YH8MPQZSN&gtm=45je6c41v9209626209za20ozb9209626381zd9209626381xf1&_p=1796725643583&gcs=G100&gcd=13p3p3p3p5l1&npa=1&dma_cps=-&dma=0&ecid=478946021&_eu=AgAAACAC&are=1&cid=1743833660.1796725647&frm=0&ibt=1&ngs=1&pscdl=denied&rcb=3&sr=1920x1080&uaa=&uab=&uafvl=&uam=&uamb=0&uap=&uapv=&uaw=0&ul=en-gb&_s=1&tag_exp=115616986~115938466~115938468~119404696~120213116~120385423~124324574~124324582~124664543~124706729~124706737&sid=1796725647&sct=1&seg=0&dl=https%3A%2F%2Fwww.cubic3.com%2F&dt=Cubic3%3A%20Global%20Connectivity%20for%20SDVs%20%26%20Mobile%20Assets&en=page_view&_fv=1&_nsi=1&_ss=1&tfd=4241",
+          "method": "POST",
+          "failureText": "net::ERR_ABORTED"
+        }
+      ],
+      "failedResponses": [],
+      "consoleErrorCount": 0,
+      "pageErrorCount": 1,
+      "warningCount": 0,
+      "analysis": {
+        "status": "down",
+        "downReason": "Navigation failed: Navigating frame was detached",
+        "resourceIssues": [],
+        "jsIssues": [],
+        "cspIssues": [],
+        "cookieBannerMissing": false,
+        "cookieBannerIsNew": false,
+        "noiseCount": 0,
+        "hasNewIssues": false
+      }
+    },
+    {
+      "name": "Slingsby Partners",
+      "url": "https://slingsbypartners.com/",
+      "finalUrl": "https://slingsbypartners.com/",
+      "title": "",
+      "mainStatus": null,
+      "blocked": false,
+      "cookieBanner": {
+        "status": "unknown",
+        "selectors": [
+          ".cookie-wrap .accept"
+        ],
+        "accepted": false
+      },
+      "startedAt": "2026-12-08T10:27:28.658Z",
+      "finishedAt": "2026-12-08T10:27:31.480Z",
+      "navigationStatus": "failed",
+      "consoleMessages": [],
+      "pageErrors": [
+        {
+          "message": "Navigation failed: Navigating frame was detached",
+          "stack": "Error: Navigating frame was detached\n    at <instance_members_initializer> (/Users/tomroper/console-error-bot/node_modules/puppeteer-core/lib/cjs/puppeteer/cdp/LifecycleWatcher.js:36:14)\n    at new LifecycleWatcher (/Users/tomroper/console-error-bot/node_modules/puppeteer-core/lib/cjs/puppeteer/cdp/LifecycleWatcher.js:40:16)\n    at CdpFrame.goto (/Users/tomroper/console-error-bot/node_modules/puppeteer-core/lib/cjs/puppeteer/cdp/Frame.js:151:29)\n    at CdpFrame.<anonymous> (/Users/tomroper/console-error-bot/node_modules/puppeteer-core/lib/cjs/puppeteer/util/decorators.js:109:27)\n    at CdpPage.goto (/Users/tomroper/console-error-bot/node_modules/puppeteer-core/lib/cjs/puppeteer/api/Page.js:580:43)\n    at checkSiteInSession (/Users/tomroper/console-error-bot/src/index.js:236:33)\n    at async checkSite (/Users/tomroper/console-error-bot/src/index.js:140:12)\n    at async lane (/Users/tomroper/console-error-bot/src/index.js:388:24)\n    at async Promise.all (index 2)\n    at async runPool (/Users/tomroper/console-error-bot/src/index.js:393:3)"
+        }
+      ],
+      "failedRequests": [],
+      "failedResponses": [],
+      "consoleErrorCount": 0,
+      "pageErrorCount": 1,
+      "warningCount": 0,
+      "analysis": {
+        "status": "down",
+        "downReason": "Navigation failed: Navigating frame was detached",
+        "resourceIssues": [],
+        "jsIssues": [],
+        "cspIssues": [],
+        "cookieBannerMissing": false,
+        "cookieBannerIsNew": false,
+        "noiseCount": 0,
+        "hasNewIssues": false
+      }
+    },
+    {
+      "name": "Syntura",
+      "url": "https://syntura.io/",
+      "finalUrl": "https://syntura.io/",
+      "title": "",
+      "mainStatus": null,
+      "blocked": false,
+      "cookieBanner": {
+        "status": "unknown",
+        "selectors": [
+          "#cn-accept-cookie"
+        ],
+        "accepted": false
+      },
+      "startedAt": "2026-12-08T10:27:30.356Z",
+      "finishedAt": "2026-12-08T10:27:31.480Z",
+      "navigationStatus": "failed",
+      "consoleMessages": [],
+      "pageErrors": [
+        {
+          "message": "Navigation failed: Navigating frame was detached",
+          "stack": "Error: Navigating frame was detached\n    at <instance_members_initializer> (/Users/tomroper/console-error-bot/node_modules/puppeteer-core/lib/cjs/puppeteer/cdp/LifecycleWatcher.js:36:14)\n    at new LifecycleWatcher (/Users/tomroper/console-error-bot/node_modules/puppeteer-core/lib/cjs/puppeteer/cdp/LifecycleWatcher.js:40:16)\n    at CdpFrame.goto (/Users/tomroper/console-error-bot/node_modules/puppeteer-core/lib/cjs/puppeteer/cdp/Frame.js:151:29)\n    at CdpFrame.<anonymous> (/Users/tomroper/console-error-bot/node_modules/puppeteer-core/lib/cjs/puppeteer/util/decorators.js:109:27)\n    at CdpPage.goto (/Users/tomroper/console-error-bot/node_modules/puppeteer-core/lib/cjs/puppeteer/api/Page.js:580:43)\n    at checkSiteInSession (/Users/tomroper/console-error-bot/src/index.js:236:33)\n    at async checkSite (/Users/tomroper/console-error-bot/src/index.js:140:12)\n    at async lane (/Users/tomroper/console-error-bot/src/index.js:388:24)\n    at async Promise.all (index 1)\n    at async runPool (/Users/tomroper/console-error-bot/src/index.js:393:3)"
+        }
+      ],
+      "failedRequests": [],
+      "failedResponses": [],
+      "consoleErrorCount": 0,
+      "pageErrorCount": 1,
+      "warningCount": 0,
+      "analysis": {
+        "status": "down",
+        "downReason": "Navigation failed: Navigating frame was detached",
+        "resourceIssues": [],
+        "jsIssues": [],
+        "cspIssues": [],
+        "cookieBannerMissing": false,
+        "cookieBannerIsNew": false,
+        "noiseCount": 0,
+        "hasNewIssues": false
+      }
+    },
+    {
+      "name": "Fenwick Elliott",
+      "url": "https://www.fenwickelliott.com/",
+      "finalUrl": "https://www.fenwickelliott.com/",
+      "title": "",
+      "mainStatus": null,
+      "blocked": false,
+      "cookieBanner": {
+        "status": "unknown",
+        "selectors": [
+          ".cmplz-btn.cmplz-accept"
+        ],
+        "accepted": false
+      },
+      "startedAt": "2026-12-08T10:27:32.072Z",
+      "finishedAt": "2026-12-08T10:27:32.072Z",
+      "navigationStatus": "failed",
+      "consoleMessages": [],
+      "pageErrors": [
+        {
+          "message": "Navigation failed: checker crashed (Connection closed.)",
+          "stack": "ConnectionClosedError: Connection closed.\n    at Connection._rawSend (/Users/tomroper/console-error-bot/node_modules/puppeteer-core/lib/cjs/puppeteer/cdp/Connection.js:106:35)\n    at Connection.send (/Users/tomroper/console-error-bot/node_modules/puppeteer-core/lib/cjs/puppeteer/cdp/Connection.js:99:21)\n    at CdpBrowser.createBrowserContext (/Users/tomroper/console-error-bot/node_modules/puppeteer-core/lib/cjs/puppeteer/cdp/Browser.js:121:61)\n    at openFreshSession (/Users/tomroper/console-error-bot/src/index.js:119:33)\n    at checkSite (/Users/tomroper/console-error-bot/src/index.js:138:25)\n    at /Users/tomroper/console-error-bot/src/index.js:556:17\n    at lane (/Users/tomroper/console-error-bot/src/index.js:388:30)\n    at async Promise.all (index 0)\n    at async runPool (/Users/tomroper/console-error-bot/src/index.js:393:3)\n    at async main (/Users/tomroper/console-error-bot/src/index.js:554:21)"
+        }
+      ],
+      "failedRequests": [],
+      "failedResponses": [],
+      "consoleErrorCount": 0,
+      "pageErrorCount": 1,
+      "warningCount": 0,
+      "analysis": {
+        "status": "down",
+        "downReason": "Navigation failed: checker crashed (Connection closed.)",
+        "resourceIssues": [],
+        "jsIssues": [],
+        "cspIssues": [],
+        "cookieBannerMissing": false,
+        "cookieBannerIsNew": false,
+        "noiseCount": 0,
+        "hasNewIssues": false
+      }
+    },
+    {
+      "name": "SEIT",
+      "url": "https://www.seitplc.com/",
+      "finalUrl": "https://www.seitplc.com/",
+      "title": "",
+      "mainStatus": null,
+      "blocked": false,
+      "cookieBanner": {
+        "status": "unknown",
+        "selectors": [
+          ".moove-gdpr-button-holder .moove-gdpr-infobar-allow-all"
+        ],
+        "accepted": false
+      },
+      "startedAt": "2026-12-08T10:27:32.978Z",
+      "finishedAt": "2026-12-08T10:27:32.978Z",
+      "navigationStatus": "failed",
+      "consoleMessages": [],
+      "pageErrors": [
+        {
+          "message": "Navigation failed: checker crashed (Connection closed.)",
+          "stack": "ConnectionClosedError: Connection closed.\n    at Connection._rawSend (/Users/tomroper/console-error-bot/node_modules/puppeteer-core/lib/cjs/puppeteer/cdp/Connection.js:106:35)\n    at Connection.send (/Users/tomroper/console-error-bot/node_modules/puppeteer-core/lib/cjs/puppeteer/cdp/Connection.js:99:21)\n    at CdpBrowser.createBrowserContext (/Users/tomroper/console-error-bot/node_modules/puppeteer-core/lib/cjs/puppeteer/cdp/Browser.js:121:61)\n    at openFreshSession (/Users/tomroper/console-error-bot/src/index.js:119:33)\n    at checkSite (/Users/tomroper/console-error-bot/src/index.js:138:25)\n    at /Users/tomroper/console-error-bot/src/index.js:556:17\n    at lane (/Users/tomroper/console-error-bot/src/index.js:388:30)\n    at async Promise.all (index 2)\n    at async runPool (/Users/tomroper/console-error-bot/src/index.js:393:3)\n    at async main (/Users/tomroper/console-error-bot/src/index.js:554:21)"
+        }
+      ],
+      "failedRequests": [],
+      "failedResponses": [],
+      "consoleErrorCount": 0,
+      "pageErrorCount": 1,
+      "warningCount": 0,
+      "analysis": {
+        "status": "down",
+        "downReason": "Navigation failed: checker crashed (Connection closed.)",
+        "resourceIssues": [],
+        "jsIssues": [],
+        "cspIssues": [],
+        "cookieBannerMissing": false,
+        "cookieBannerIsNew": false,
+        "noiseCount": 0,
+        "hasNewIssues": false
+      }
+    },
+    {
+      "name": "SDCL Group",
+      "url": "https://www.sdclgroup.com/",
+      "finalUrl": "https://www.sdclgroup.com/",
+      "title": "",
+      "mainStatus": null,
+      "blocked": false,
+      "cookieBanner": {
+        "status": "unknown",
+        "selectors": [
+          ".moove-gdpr-button-holder .moove-gdpr-infobar-allow-all"
+        ],
+        "accepted": false
+      },
+      "startedAt": "2026-12-08T10:27:32.585Z",
+      "finishedAt": "2026-12-08T10:27:32.585Z",
+      "navigationStatus": "failed",
+      "consoleMessages": [],
+      "pageErrors": [
+        {
+          "message": "Navigation failed: checker crashed (Connection closed.)",
+          "stack": "ConnectionClosedError: Connection closed.\n    at Connection._rawSend (/Users/tomroper/console-error-bot/node_modules/puppeteer-core/lib/cjs/puppeteer/cdp/Connection.js:106:35)\n    at Connection.send (/Users/tomroper/console-error-bot/node_modules/puppeteer-core/lib/cjs/puppeteer/cdp/Connection.js:99:21)\n    at CdpBrowser.createBrowserContext (/Users/tomroper/console-error-bot/node_modules/puppeteer-core/lib/cjs/puppeteer/cdp/Browser.js:121:61)\n    at openFreshSession (/Users/tomroper/console-error-bot/src/index.js:119:33)\n    at checkSite (/Users/tomroper/console-error-bot/src/index.js:138:25)\n    at /Users/tomroper/console-error-bot/src/index.js:556:17\n    at lane (/Users/tomroper/console-error-bot/src/index.js:388:30)\n    at async Promise.all (index 1)\n    at async runPool (/Users/tomroper/console-error-bot/src/index.js:393:3)\n    at async main (/Users/tomroper/console-error-bot/src/index.js:554:21)"
+        }
+      ],
+      "failedRequests": [],
+      "failedResponses": [],
+      "consoleErrorCount": 0,
+      "pageErrorCount": 1,
+      "warningCount": 0,
+      "analysis": {
+        "status": "down",
+        "downReason": "Navigation failed: checker crashed (Connection closed.)",
+        "resourceIssues": [],
+        "jsIssues": [],
+        "cspIssues": [],
+        "cookieBannerMissing": false,
+        "cookieBannerIsNew": false,
+        "noiseCount": 0,
+        "hasNewIssues": false
+      }
+    },
+    {
+      "name": "Somerston",
+      "url": "https://www.somerston.com/",
+      "finalUrl": "https://www.somerston.com/",
+      "title": "",
+      "mainStatus": null,
+      "blocked": false,
+      "cookieBanner": {
+        "status": "unknown",
+        "selectors": [
+          ".moove-gdpr-button-holder .moove-gdpr-infobar-allow-all"
+        ],
+        "accepted": false
+      },
+      "startedAt": "2026-12-08T10:27:32.903Z",
+      "finishedAt": "2026-12-08T10:27:32.903Z",
+      "navigationStatus": "failed",
+      "consoleMessages": [],
+      "pageErrors": [
+        {
+          "message": "Navigation failed: checker crashed (Connection closed.)",
+          "stack": "ConnectionClosedError: Connection closed.\n    at Connection._rawSend (/Users/tomroper/console-error-bot/node_modules/puppeteer-core/lib/cjs/puppeteer/cdp/Connection.js:106:35)\n    at Connection.send (/Users/tomroper/console-error-bot/node_modules/puppeteer-core/lib/cjs/puppeteer/cdp/Connection.js:99:21)\n    at CdpBrowser.createBrowserContext (/Users/tomroper/console-error-bot/node_modules/puppeteer-core/lib/cjs/puppeteer/cdp/Browser.js:121:61)\n    at openFreshSession (/Users/tomroper/console-error-bot/src/index.js:119:33)\n    at checkSite (/Users/tomroper/console-error-bot/src/index.js:138:25)\n    at /Users/tomroper/console-error-bot/src/index.js:556:17\n    at lane (/Users/tomroper/console-error-bot/src/index.js:388:30)\n    at async Promise.all (index 0)\n    at async runPool (/Users/tomroper/console-error-bot/src/index.js:393:3)\n    at async main (/Users/tomroper/console-error-bot/src/index.js:554:21)"
+        }
+      ],
+      "failedRequests": [],
+      "failedResponses": [],
+      "consoleErrorCount": 0,
+      "pageErrorCount": 1,
+      "warningCount": 0,
+      "analysis": {
+        "status": "down",
+        "downReason": "Navigation failed: checker crashed (Connection closed.)",
+        "resourceIssues": [],
+        "jsIssues": [],
+        "cspIssues": [],
+        "cookieBannerMissing": false,
+        "cookieBannerIsNew": false,
+        "noiseCount": 0,
+        "hasNewIssues": false
+      }
+    },
+    {
+      "name": "Somerston Asset Management",
+      "url": "https://www.somerston-am.com/",
+      "finalUrl": "https://www.somerston-am.com/",
+      "title": "",
+      "mainStatus": null,
+      "blocked": false,
+      "cookieBanner": {
+        "status": "unknown",
+        "selectors": [
+          ".moove-gdpr-button-holder .moove-gdpr-infobar-allow-all"
+        ],
+        "accepted": false
+      },
+      "startedAt": "2026-12-08T10:27:34.500Z",
+      "finishedAt": "2026-12-08T10:27:34.500Z",
+      "navigationStatus": "failed",
+      "consoleMessages": [],
+      "pageErrors": [
+        {
+          "message": "Navigation failed: checker crashed (Connection closed.)",
+          "stack": "ConnectionClosedError: Connection closed.\n    at Connection._rawSend (/Users/tomroper/console-error-bot/node_modules/puppeteer-core/lib/cjs/puppeteer/cdp/Connection.js:106:35)\n    at Connection.send (/Users/tomroper/console-error-bot/node_modules/puppeteer-core/lib/cjs/puppeteer/cdp/Connection.js:99:21)\n    at CdpBrowser.createBrowserContext (/Users/tomroper/console-error-bot/node_modules/puppeteer-core/lib/cjs/puppeteer/cdp/Browser.js:121:61)\n    at openFreshSession (/Users/tomroper/console-error-bot/src/index.js:119:33)\n    at checkSite (/Users/tomroper/console-error-bot/src/index.js:138:25)\n    at /Users/tomroper/console-error-bot/src/index.js:556:17\n    at lane (/Users/tomroper/console-error-bot/src/index.js:388:30)\n    at async Promise.all (index 1)\n    at async runPool (/Users/tomroper/console-error-bot/src/index.js:393:3)\n    at async main (/Users/tomroper/console-error-bot/src/index.js:554:21)"
+        }
+      ],
+      "failedRequests": [],
+      "failedResponses": [],
+      "consoleErrorCount": 0,
+      "pageErrorCount": 1,
+      "warningCount": 0,
+      "analysis": {
+        "status": "down",
+        "downReason": "Navigation failed: checker crashed (Connection closed.)",
+        "resourceIssues": [],
+        "jsIssues": [],
+        "cspIssues": [],
+        "cookieBannerMissing": false,
+        "cookieBannerIsNew": false,
+        "noiseCount": 0,
+        "hasNewIssues": false
+      }
+    },
+    {
+      "name": "Somerston Capital",
+      "url": "https://www.somerstoncapital.com/",
+      "finalUrl": "https://www.somerstoncapital.com/",
+      "title": "",
+      "mainStatus": null,
+      "blocked": false,
+      "cookieBanner": {
+        "status": "unknown",
+        "selectors": [
+          ".moove-gdpr-button-holder .moove-gdpr-infobar-allow-all"
+        ],
+        "accepted": false
+      },
+      "startedAt": "2026-12-08T10:27:34.732Z",
+      "finishedAt": "2026-12-08T10:27:34.732Z",
+      "navigationStatus": "failed",
+      "consoleMessages": [],
+      "pageErrors": [
+        {
+          "message": "Navigation failed: checker crashed (Connection closed.)",
+          "stack": "ConnectionClosedError: Connection closed.\n    at Connection._rawSend (/Users/tomroper/console-error-bot/node_modules/puppeteer-core/lib/cjs/puppeteer/cdp/Connection.js:106:35)\n    at Connection.send (/Users/tomroper/console-error-bot/node_modules/puppeteer-core/lib/cjs/puppeteer/cdp/Connection.js:99:21)\n    at CdpBrowser.createBrowserContext (/Users/tomroper/console-error-bot/node_modules/puppeteer-core/lib/cjs/puppeteer/cdp/Browser.js:121:61)\n    at openFreshSession (/Users/tomroper/console-error-bot/src/index.js:119:33)\n    at checkSite (/Users/tomroper/console-error-bot/src/index.js:138:25)\n    at /Users/tomroper/console-error-bot/src/index.js:556:17\n    at lane (/Users/tomroper/console-error-bot/src/index.js:388:30)\n    at async Promise.all (index 0)\n    at async runPool (/Users/tomroper/console-error-bot/src/index.js:393:3)\n    at async main (/Users/tomroper/console-error-bot/src/index.js:554:21)"
+        }
+      ],
+      "failedRequests": [],
+      "failedResponses": [],
+      "consoleErrorCount": 0,
+      "pageErrorCount": 1,
+      "warningCount": 0,
+      "analysis": {
+        "status": "down",
+        "downReason": "Navigation failed: checker crashed (Connection closed.)",
+        "resourceIssues": [],
+        "jsIssues": [],
+        "cspIssues": [],
+        "cookieBannerMissing": false,
+        "cookieBannerIsNew": false,
+        "noiseCount": 0,
+        "hasNewIssues": false
+      }
+    },
+    {
+      "name": "UKI NETS",
+      "url": "https://www.ukinets.org/",
+      "finalUrl": "https://www.ukinets.org/",
+      "title": "",
+      "mainStatus": null,
+      "blocked": false,
+      "cookieBanner": {
+        "status": "unknown",
+        "selectors": [
+          ".moove-gdpr-button-holder .moove-gdpr-infobar-allow-all"
+        ],
+        "accepted": false
+      },
+      "startedAt": "2026-12-08T10:27:34.536Z",
+      "finishedAt": "2026-12-08T10:27:34.536Z",
+      "navigationStatus": "failed",
+      "consoleMessages": [],
+      "pageErrors": [
+        {
+          "message": "Navigation failed: checker crashed (Connection closed.)",
+          "stack": "ConnectionClosedError: Connection closed.\n    at Connection._rawSend (/Users/tomroper/console-error-bot/node_modules/puppeteer-core/lib/cjs/puppeteer/cdp/Connection.js:106:35)\n    at Connection.send (/Users/tomroper/console-error-bot/node_modules/puppeteer-core/lib/cjs/puppeteer/cdp/Connection.js:99:21)\n    at CdpBrowser.createBrowserContext (/Users/tomroper/console-error-bot/node_modules/puppeteer-core/lib/cjs/puppeteer/cdp/Browser.js:121:61)\n    at openFreshSession (/Users/tomroper/console-error-bot/src/index.js:119:33)\n    at checkSite (/Users/tomroper/console-error-bot/src/index.js:138:25)\n    at /Users/tomroper/console-error-bot/src/index.js:556:17\n    at lane (/Users/tomroper/console-error-bot/src/index.js:388:30)\n    at async Promise.all (index 2)\n    at async runPool (/Users/tomroper/console-error-bot/src/index.js:393:3)\n    at async main (/Users/tomroper/console-error-bot/src/index.js:554:21)"
+        }
+      ],
+      "failedRequests": [],
+      "failedResponses": [],
+      "consoleErrorCount": 0,
+      "pageErrorCount": 1,
+      "warningCount": 0,
+      "analysis": {
+        "status": "down",
+        "downReason": "Navigation failed: checker crashed (Connection closed.)",
+        "resourceIssues": [],
+        "jsIssues": [],
+        "cspIssues": [],
+        "cookieBannerMissing": false,
+        "cookieBannerIsNew": false,
+        "noiseCount": 0,
+        "hasNewIssues": false
+      }
+    },
+    {
+      "name": "Re-Circulate",
+      "url": "https://www.re-circulate.org/",
+      "finalUrl": "https://www.re-circulate.org/",
+      "title": "",
+      "mainStatus": null,
+      "blocked": false,
+      "cookieBanner": {
+        "status": "unknown",
+        "selectors": [
+          "#CybotCookiebotDialogBodyLevelButtonLevelOptinAllowAll"
+        ],
+        "accepted": false
+      },
+      "startedAt": "2026-12-08T10:27:34.346Z",
+      "finishedAt": "2026-12-08T10:27:34.346Z",
+      "navigationStatus": "failed",
+      "consoleMessages": [],
+      "pageErrors": [
+        {
+          "message": "Navigation failed: checker crashed (Connection closed.)",
+          "stack": "ConnectionClosedError: Connection closed.\n    at Connection._rawSend (/Users/tomroper/console-error-bot/node_modules/puppeteer-core/lib/cjs/puppeteer/cdp/Connection.js:106:35)\n    at Connection.send (/Users/tomroper/console-error-bot/node_modules/puppeteer-core/lib/cjs/puppeteer/cdp/Connection.js:99:21)\n    at CdpBrowser.createBrowserContext (/Users/tomroper/console-error-bot/node_modules/puppeteer-core/lib/cjs/puppeteer/cdp/Browser.js:121:61)\n    at openFreshSession (/Users/tomroper/console-error-bot/src/index.js:119:33)\n    at checkSite (/Users/tomroper/console-error-bot/src/index.js:138:25)\n    at /Users/tomroper/console-error-bot/src/index.js:556:17\n    at lane (/Users/tomroper/console-error-bot/src/index.js:388:30)\n    at async Promise.all (index 3)\n    at async runPool (/Users/tomroper/console-error-bot/src/index.js:393:3)\n    at async main (/Users/tomroper/console-error-bot/src/index.js:554:21)"
+        }
+      ],
+      "failedRequests": [],
+      "failedResponses": [],
+      "consoleErrorCount": 0,
+      "pageErrorCount": 1,
+      "warningCount": 0,
+      "analysis": {
+        "status": "down",
+        "downReason": "Navigation failed: checker crashed (Connection closed.)",
+        "resourceIssues": [],
+        "jsIssues": [],
+        "cspIssues": [],
+        "cookieBannerMissing": false,
+        "cookieBannerIsNew": false,
+        "noiseCount": 0,
+        "hasNewIssues": false
+      }
+    },
+    {
+      "name": "Natilik",
+      "url": "https://www.natilik.com/",
+      "finalUrl": "https://www.natilik.com/",
+      "title": "",
+      "mainStatus": null,
+      "blocked": false,
+      "cookieBanner": {
+        "status": "unknown",
+        "selectors": [
+          ".moove-gdpr-button-holder .moove-gdpr-infobar-allow-all"
+        ],
+        "accepted": false
+      },
+      "startedAt": "2026-12-08T10:27:35.674Z",
+      "finishedAt": "2026-12-08T10:27:35.674Z",
+      "navigationStatus": "failed",
+      "consoleMessages": [],
+      "pageErrors": [
+        {
+          "message": "Navigation failed: checker crashed (Connection closed.)",
+          "stack": "ConnectionClosedError: Connection closed.\n    at Connection._rawSend (/Users/tomroper/console-error-bot/node_modules/puppeteer-core/lib/cjs/puppeteer/cdp/Connection.js:106:35)\n    at Connection.send (/Users/tomroper/console-error-bot/node_modules/puppeteer-core/lib/cjs/puppeteer/cdp/Connection.js:99:21)\n    at CdpBrowser.createBrowserContext (/Users/tomroper/console-error-bot/node_modules/puppeteer-core/lib/cjs/puppeteer/cdp/Browser.js:121:61)\n    at openFreshSession (/Users/tomroper/console-error-bot/src/index.js:119:33)\n    at checkSite (/Users/tomroper/console-error-bot/src/index.js:138:25)\n    at /Users/tomroper/console-error-bot/src/index.js:556:17\n    at lane (/Users/tomroper/console-error-bot/src/index.js:388:30)\n    at async Promise.all (index 3)\n    at async runPool (/Users/tomroper/console-error-bot/src/index.js:393:3)\n    at async main (/Users/tomroper/console-error-bot/src/index.js:554:21)"
+        }
+      ],
+      "failedRequests": [],
+      "failedResponses": [],
+      "consoleErrorCount": 0,
+      "pageErrorCount": 1,
+      "warningCount": 0,
+      "analysis": {
+        "status": "down",
+        "downReason": "Navigation failed: checker crashed (Connection closed.)",
+        "resourceIssues": [],
+        "jsIssues": [],
+        "cspIssues": [],
+        "cookieBannerMissing": false,
+        "cookieBannerIsNew": false,
+        "noiseCount": 0,
+        "hasNewIssues": false
+      }
+    },
+    {
+      "name": "Hampshire Trust Bank",
+      "url": "https://www.htb.co.uk/",
+      "finalUrl": "https://www.htb.co.uk/",
+      "title": "",
+      "mainStatus": null,
+      "blocked": false,
+      "cookieBanner": {
+        "status": "unknown",
+        "selectors": [
+          "#ccc-notify-accept"
+        ],
+        "accepted": false
+      },
+      "startedAt": "2026-12-08T10:27:35.611Z",
+      "finishedAt": "2026-12-08T10:27:35.611Z",
+      "navigationStatus": "failed",
+      "consoleMessages": [],
+      "pageErrors": [
+        {
+          "message": "Navigation failed: checker crashed (Connection closed.)",
+          "stack": "ConnectionClosedError: Connection closed.\n    at Connection._rawSend (/Users/tomroper/console-error-bot/node_modules/puppeteer-core/lib/cjs/puppeteer/cdp/Connection.js:106:35)\n    at Connection.send (/Users/tomroper/console-error-bot/node_modules/puppeteer-core/lib/cjs/puppeteer/cdp/Connection.js:99:21)\n    at CdpBrowser.createBrowserContext (/Users/tomroper/console-error-bot/node_modules/puppeteer-core/lib/cjs/puppeteer/cdp/Browser.js:121:61)\n    at openFreshSession (/Users/tomroper/console-error-bot/src/index.js:119:33)\n    at checkSite (/Users/tomroper/console-error-bot/src/index.js:138:25)\n    at /Users/tomroper/console-error-bot/src/index.js:556:17\n    at lane (/Users/tomroper/console-error-bot/src/index.js:388:30)\n    at async Promise.all (index 1)\n    at async runPool (/Users/tomroper/console-error-bot/src/index.js:393:3)\n    at async main (/Users/tomroper/console-error-bot/src/index.js:554:21)"
+        }
+      ],
+      "failedRequests": [],
+      "failedResponses": [],
+      "consoleErrorCount": 0,
+      "pageErrorCount": 1,
+      "warningCount": 0,
+      "analysis": {
+        "status": "down",
+        "downReason": "Navigation failed: checker crashed (Connection closed.)",
+        "resourceIssues": [],
+        "jsIssues": [],
+        "cspIssues": [],
+        "cookieBannerMissing": false,
+        "cookieBannerIsNew": false,
+        "noiseCount": 0,
+        "hasNewIssues": false
+      }
+    },
+    {
+      "name": "Prima",
+      "url": "https://www.helloprima.com/",
+      "finalUrl": "https://www.helloprima.com/",
+      "title": "",
+      "mainStatus": null,
+      "blocked": false,
+      "cookieBanner": {
+        "status": "unknown",
+        "selectors": [
+          "#CybotCookiebotDialogBodyLevelButtonLevelOptinAllowAll"
+        ],
+        "accepted": false
+      },
+      "startedAt": "2026-12-08T10:27:35.326Z",
+      "finishedAt": "2026-12-08T10:27:35.326Z",
+      "navigationStatus": "failed",
+      "consoleMessages": [],
+      "pageErrors": [
+        {
+          "message": "Navigation failed: checker crashed (Connection closed.)",
+          "stack": "ConnectionClosedError: Connection closed.\n    at Connection._rawSend (/Users/tomroper/console-error-bot/node_modules/puppeteer-core/lib/cjs/puppeteer/cdp/Connection.js:106:35)\n    at Connection.send (/Users/tomroper/console-error-bot/node_modules/puppeteer-core/lib/cjs/puppeteer/cdp/Connection.js:99:21)\n    at CdpBrowser.createBrowserContext (/Users/tomroper/console-error-bot/node_modules/puppeteer-core/lib/cjs/puppeteer/cdp/Browser.js:121:61)\n    at openFreshSession (/Users/tomroper/console-error-bot/src/index.js:119:33)\n    at checkSite (/Users/tomroper/console-error-bot/src/index.js:138:25)\n    at /Users/tomroper/console-error-bot/src/index.js:556:17\n    at lane (/Users/tomroper/console-error-bot/src/index.js:388:30)\n    at async Promise.all (index 2)\n    at async runPool (/Users/tomroper/console-error-bot/src/index.js:393:3)\n    at async main (/Users/tomroper/console-error-bot/src/index.js:554:21)"
+        }
+      ],
+      "failedRequests": [],
+      "failedResponses": [],
+      "consoleErrorCount": 0,
+      "pageErrorCount": 1,
+      "warningCount": 0,
+      "analysis": {
+        "status": "down",
+        "downReason": "Navigation failed: checker crashed (Connection closed.)",
+        "resourceIssues": [],
+        "jsIssues": [],
+        "cspIssues": [],
+        "cookieBannerMissing": false,
+        "cookieBannerIsNew": false,
+        "noiseCount": 0,
+        "hasNewIssues": false
+      }
+    },
+    {
+      "name": "mymediset",
+      "url": "https://mymediset.net/",
+      "finalUrl": "https://mymediset.net/",
+      "title": "",
+      "mainStatus": null,
+      "blocked": false,
+      "cookieBanner": {
+        "status": "unknown",
+        "selectors": [
+          "#cookie-consent .btns button:first-of-type"
+        ],
+        "accepted": false
+      },
+      "startedAt": "2026-12-08T10:27:36.642Z",
+      "finishedAt": "2026-12-08T10:27:36.642Z",
+      "navigationStatus": "failed",
+      "consoleMessages": [],
+      "pageErrors": [
+        {
+          "message": "Navigation failed: checker crashed (Connection closed.)",
+          "stack": "ConnectionClosedError: Connection closed.\n    at Connection._rawSend (/Users/tomroper/console-error-bot/node_modules/puppeteer-core/lib/cjs/puppeteer/cdp/Connection.js:106:35)\n    at Connection.send (/Users/tomroper/console-error-bot/node_modules/puppeteer-core/lib/cjs/puppeteer/cdp/Connection.js:99:21)\n    at CdpBrowser.createBrowserContext (/Users/tomroper/console-error-bot/node_modules/puppeteer-core/lib/cjs/puppeteer/cdp/Browser.js:121:61)\n    at openFreshSession (/Users/tomroper/console-error-bot/src/index.js:119:33)\n    at checkSite (/Users/tomroper/console-error-bot/src/index.js:138:25)\n    at /Users/tomroper/console-error-bot/src/index.js:556:17\n    at lane (/Users/tomroper/console-error-bot/src/index.js:388:30)\n    at async Promise.all (index 0)\n    at async runPool (/Users/tomroper/console-error-bot/src/index.js:393:3)\n    at async main (/Users/tomroper/console-error-bot/src/index.js:554:21)"
+        }
+      ],
+      "failedRequests": [],
+      "failedResponses": [],
+      "consoleErrorCount": 0,
+      "pageErrorCount": 1,
+      "warningCount": 0,
+      "analysis": {
+        "status": "down",
+        "downReason": "Navigation failed: checker crashed (Connection closed.)",
+        "resourceIssues": [],
+        "jsIssues": [],
+        "cspIssues": [],
+        "cookieBannerMissing": false,
+        "cookieBannerIsNew": false,
+        "noiseCount": 0,
+        "hasNewIssues": false
+      }
+    },
+    {
+      "name": "Wireless Infrastructure Group",
+      "url": "https://www.wirelessinfrastructure.com/",
+      "finalUrl": "https://www.wirelessinfrastructure.com/",
+      "title": "",
+      "mainStatus": null,
+      "blocked": false,
+      "cookieBanner": {
+        "status": "unknown",
+        "selectors": [
+          ".moove-gdpr-button-holder .moove-gdpr-infobar-allow-all"
+        ],
+        "accepted": false
+      },
+      "startedAt": "2026-12-08T10:27:36.521Z",
+      "finishedAt": "2026-12-08T10:27:36.521Z",
+      "navigationStatus": "failed",
+      "consoleMessages": [],
+      "pageErrors": [
+        {
+          "message": "Navigation failed: checker crashed (Connection closed.)",
+          "stack": "ConnectionClosedError: Connection closed.\n    at Connection._rawSend (/Users/tomroper/console-error-bot/node_modules/puppeteer-core/lib/cjs/puppeteer/cdp/Connection.js:106:35)\n    at Connection.send (/Users/tomroper/console-error-bot/node_modules/puppeteer-core/lib/cjs/puppeteer/cdp/Connection.js:99:21)\n    at CdpBrowser.createBrowserContext (/Users/tomroper/console-error-bot/node_modules/puppeteer-core/lib/cjs/puppeteer/cdp/Browser.js:121:61)\n    at openFreshSession (/Users/tomroper/console-error-bot/src/index.js:119:33)\n    at checkSite (/Users/tomroper/console-error-bot/src/index.js:138:25)\n    at /Users/tomroper/console-error-bot/src/index.js:556:17\n    at lane (/Users/tomroper/console-error-bot/src/index.js:388:30)\n    at async Promise.all (index 2)\n    at async runPool (/Users/tomroper/console-error-bot/src/index.js:393:3)\n    at async main (/Users/tomroper/console-error-bot/src/index.js:554:21)"
+        }
+      ],
+      "failedRequests": [],
+      "failedResponses": [],
+      "consoleErrorCount": 0,
+      "pageErrorCount": 1,
+      "warningCount": 0,
+      "analysis": {
+        "status": "down",
+        "downReason": "Navigation failed: checker crashed (Connection closed.)",
+        "resourceIssues": [],
+        "jsIssues": [],
+        "cspIssues": [],
+        "cookieBannerMissing": false,
+        "cookieBannerIsNew": false,
+        "noiseCount": 0,
+        "hasNewIssues": false
+      }
+    }
+  ]
+}

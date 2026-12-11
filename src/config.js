@@ -29,6 +29,13 @@ module.exports = {
   waitAfterLoadMs: parseNumber(process.env.WAIT_AFTER_LOAD_MS, 5000),
   cookieBannerTimeoutMs: parseNumber(process.env.COOKIE_BANNER_TIMEOUT_MS, 10000),
   concurrency: parseNumber(process.env.CONCURRENCY, 4),
+  // Extra attempts, each in a fresh browser, for sites whose check failed
+  // because the checker's own browser died.
+  checkerRetries: parseNumber(process.env.CHECKER_RETRIES, 2),
+  // Upper limit for one site's whole check. Longer than every wait inside it
+  // added together, so it only fires when a browser call has hung.
+  siteTimeoutMs: parseNumber(process.env.SITE_TIMEOUT_MS, 180000),
+  checkerRetryDelayMs: parseNumber(process.env.CHECKER_RETRY_DELAY_MS, 3000),
   siteFilter: (process.env.SITE_FILTER || "").trim().toLowerCase(),
   outputDir: "reports",
   reportsToKeep: parseNumber(process.env.REPORTS_TO_KEEP, 60),

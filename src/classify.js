@@ -22,6 +22,16 @@ const SECOND_LEVEL_TLDS = new Set([
 const BLOCKED_TITLE_PATTERN =
   /just a moment|attention required|access denied|verify you are|are you a robot|checking your browser|cloudflare/i;
 
+// Errors that mean the checker's own browser died or lost its connection
+// (Chrome crashed, its window was closed, the machine slept). They say
+// nothing about the site, so they must never be reported as "site down".
+const CHECKER_FAILURE_PATTERN =
+  /Navigating frame was detached|detached frame|Connection closed|Target closed|Session closed|TargetCloseError|browser has disconnected|browser disconnected|checker crashed|checker offline|Requesting main frame too early/i;
+
+function isCheckerFailureMessage(message) {
+  return CHECKER_FAILURE_PATTERN.test(message || "");
+}
+
 function apexDomain(hostname) {
   const parts = hostname.toLowerCase().replace(/^www\./, "").split(".");
   if (parts.length <= 2) {
@@ -258,8 +268,16 @@ function classifyResult(result, noisePatterns) {
 
   const cookieBannerMissing = Boolean(result.cookieBanner && result.cookieBanner.status === "missing");
 
+  // The message check also covers reports written before the checkerFailure
+  // flag existed.
+  const checkerFailed =
+    result.navigationStatus === "failed" &&
+    (result.checkerFailure === true || isCheckerFailureMessage(downReason));
+
   let status = "ok";
-  if (result.navigationStatus === "failed") {
+  if (checkerFailed) {
+    status = "unchecked";
+  } else if (result.navigationStatus === "failed") {
     status = "down";
   } else if (result.blocked) {
     status = "blocked";
@@ -289,16 +307,36 @@ function cookieBannerFingerprint(siteUrl, state) {
   return `${siteUrl}|cookie-banner-${state}`;
 }
 
-// Builds site-url → Set(fingerprints) from a previous report so the current
-// run can mark which issues are new. Works with both old- and new-format
-// reports because it fingerprints the raw captured signals.
-function buildPreviousFingerprints(previousReport) {
+// Builds site-url → Set(fingerprints) from earlier reports so the current run
+// can mark which issues are new. Takes one report or a list, newest first.
+// Each site is compared against the newest report in which it actually
+// loaded: a run where the checker crashed (or the site was down) holds no
+// errors for that site (nor does a bot-protection page), and comparing
+// against it would badge every existing
+// issue as new. Works with both old- and new-format reports because it
+// fingerprints the raw captured signals.
+function buildPreviousFingerprints(previousReports) {
   const bySite = new Map();
-  if (!previousReport || !Array.isArray(previousReport.results)) {
-    return bySite;
+  const reports = (Array.isArray(previousReports) ? previousReports : [previousReports]).filter(
+    (report) => report && Array.isArray(report.results),
+  );
+
+  for (const report of reports) {
+    for (const result of report.results) {
+      // A bot-protection challenge page is not the site loading either.
+      if (bySite.has(result.url) || result.navigationStatus === "failed" || result.blocked) {
+        continue;
+      }
+
+      bySite.set(result.url, fingerprintsForResult(result));
+    }
   }
 
-  for (const result of previousReport.results) {
+  return bySite;
+}
+
+function fingerprintsForResult(result) {
+  {
     const fingerprints = new Set();
 
     for (const message of result.consoleMessages || []) {
@@ -331,10 +369,8 @@ function buildPreviousFingerprints(previousReport) {
       fingerprints.add(fingerprint(result.url, stripQuery(response.url)));
     }
 
-    bySite.set(result.url, fingerprints);
+    return fingerprints;
   }
-
-  return bySite;
 }
 
 function markNewIssues(result, analysis, previousFingerprints) {
@@ -366,5 +402,6 @@ module.exports = {
   BLOCKED_TITLE_PATTERN,
   buildPreviousFingerprints,
   classifyResult,
+  isCheckerFailureMessage,
   markNewIssues,
 };

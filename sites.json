@@ -131,7 +131,7 @@
     {
       "name": "Xiatech",
       "url": "https://www.xiatech.io/",
-      "cookieSelectors": [".moove-gdpr-button-holder .moove-gdpr-infobar-allow-all"]
+      "cookieSelectors": [".xt-cookie .xt-cookie-btn.is-accept"]
     },
     {
       "name": "Harrison Catering",
@@ -191,7 +191,7 @@
     {
       "name": "Somerston Asset Management",
       "url": "https://www.somerston-am.com/",
-      "cookieSelectors": [".moove-gdpr-button-holder .moove-gdpr-infobar-allow-all"]
+      "cookieSelectors": [".cookie-banner_component [fs-cc=\"allow\"]"]
     },
     {
       "name": "Somerston Capital",

@@ -73,6 +73,38 @@ Run the bot from a network without ad-blocking DNS or a filtering VPN:
 blocked tracker and consent-tool domains hide exactly the errors this bot is
 looking for.
 
+## When the bot itself fails
+
+A site is reported as "didn't load at all" only after it failed to load twice
+in one run, in two separate browsers, while the bot could still reach the
+internet. Everything else that stops a check is treated as the bot's problem:
+
+- Chrome crashes or its window is closed part-way through a run: the sites
+  that were not finished are checked again in a fresh browser.
+- A page fails with a network error or a timeout: the bot first opens two
+  unrelated public URLs in the same browser. If neither answers, the bot is
+  offline and the site is checked again later in the run.
+- One site's check runs past `SITE_TIMEOUT_MS`: it is tried once more.
+
+Sites the bot still could not check are listed in the alert as "Not checked",
+apart from the sites that need attention. A check that timed out gets its own
+line, because a page that freezes the browser looks the same from here.
+
+A limit worth knowing: the bot cannot tell a site that is down from a partial
+network fault on its own side (a VPN or DNS filter that blocks some hosts).
+Both end as "didn't load at all", after the second attempt.
+
+Exit codes: 0 all clear, 1 a site needs attention, 2 nothing needs attention
+but some sites could not be checked, 3 the run itself failed (an error, or it
+ended without writing a report).
+
+The "new" badge compares each site with the newest report in which that site
+actually loaded (not a crashed check, a failed load or a bot-protection page),
+so a crashed run does not make old issues look new.
+
+`npm test` proves the crash, offline and timeout cases with a real Chrome
+against a local web server.
+
 ## Configuration
 
 Environment variables (`.env`):
@@ -84,6 +116,10 @@ Environment variables (`.env`):
   calling it missing (default 10000)
 - `CONCURRENCY`: how many pages to check in parallel (default 4)
 - `REPORTS_TO_KEEP`: how many JSON reports to keep in `reports/` (default 60)
+- `CHECKER_RETRIES`: extra attempts, each in a fresh browser, for sites whose
+  check failed because the bot's own Chrome died (default 2)
+- `SITE_TIMEOUT_MS`: upper limit for one site's whole check, for when a
+  browser call hangs (default 180000)
 - `SITE_FILTER`: check only sites whose name/url contains this substring —
   handy for testing one site (`SITE_FILTER=wealthtime npm run check`)
 - `SLACK_ENABLED`, `SLACK_BOT_TOKEN`, `SLACK_CHANNEL_ID`: Slack alerting
@@ -122,6 +158,20 @@ crontab cron/console-error-bot.crontab
 The schedule is hourly (`0 * * * *`). Console errors on these sites don't
 change minute-to-minute, and a slower cadence drastically reduces
 Cloudflare blocks.
+
+### Running on another machine
+
+1. Clone the repo and run `npm install` (this also downloads Chrome for
+   Puppeteer).
+2. Create `.env` from `.env.example`. It is not in git, so the Slack values
+   have to be added by hand: `SLACK_ENABLED=true`, `SLACK_BOT_TOKEN` and
+   `SLACK_CHANNEL_ID`.
+3. Edit the path in `cron/console-error-bot.crontab` to where the repo lives
+   on that machine, then install it with the command above.
+4. If node comes from nvm or another location cron cannot see, put
+   `NODE_BIN=/full/path/to/node` at the start of the crontab command.
+5. Run `npm run slack:test` once to confirm the token and channel work, and
+   check `logs/cron.log` after the first scheduled run.
 
 Note: a non-headless browser under `cron` can be unreliable on macOS because
 `cron` is not a GUI-first launcher. If you start seeing Chrome launch failures

@@ -7,6 +7,7 @@ const {
   BLOCKED_TITLE_PATTERN,
   buildPreviousFingerprints,
   classifyResult,
+  isCheckerFailureMessage,
   markNewIssues,
 } = require("./classify");
 const { checkCookieBanner } = require("./cookie-banner");
@@ -134,12 +135,71 @@ async function closeSession(browser, context) {
   await context.close().catch(() => {});
 }
 
+// Navigation errors that can come from the checker's side as easily as from
+// the site: no route out, a dropped VPN, a timeout after the laptop slept.
+const NETWORK_ERROR_PATTERN = /net::ERR_|timeout|timed out/i;
+const CONNECTIVITY_PROBE_URLS = [
+  "https://www.gstatic.com/generate_204",
+  "https://cloudflare.com/cdn-cgi/trace",
+];
+const CONNECTIVITY_PROBE_TIMEOUT_MS = 8000;
+const CONNECTIVITY_CACHE_MS = 10000;
+const connectivityByBrowser = new WeakMap();
+
+// Asks, through the same browser, whether the checker can reach the internet
+// at all. Two unrelated hosts, so one of them being down proves nothing.
+async function probeConnectivity(context) {
+  for (const url of CONNECTIVITY_PROBE_URLS) {
+    let page;
+    try {
+      page = await context.newPage();
+      const response = await page.goto(url, {
+        waitUntil: "domcontentloaded",
+        timeout: CONNECTIVITY_PROBE_TIMEOUT_MS,
+      });
+      if (response) {
+        return true;
+      }
+    } catch {
+      // Try the next host.
+    } finally {
+      if (page) {
+        await page.close().catch(() => {});
+      }
+    }
+  }
+
+  return false;
+}
+
+// Several sites fail at once when the network drops, so the answer is shared
+// for a few seconds instead of probing once per site.
+function checkerIsOnline(context) {
+  const browser = context.browser();
+  const cached = connectivityByBrowser.get(browser);
+  if (cached && Date.now() - cached.at < CONNECTIVITY_CACHE_MS) {
+    return cached.result;
+  }
+
+  const result = probeConnectivity(context).catch(() => false);
+  connectivityByBrowser.set(browser, { at: Date.now(), result });
+  return result;
+}
+
+function browserIsConnected(page) {
+  try {
+    return page.browser().connected;
+  } catch {
+    return false;
+  }
+}
+
 async function checkSite(browser, site, userAgent) {
   const context = await openFreshSession(browser);
   try {
     return await checkSiteInSession(context, site, userAgent);
   } finally {
-    await closeSession(browser, context);
+    await withTimeout(closeSession(browser, context), 15000, "Closing the session").catch(() => {});
   }
 }
 
@@ -228,6 +288,8 @@ async function checkSiteInSession(context, site, userAgent) {
 
   const startedAt = nowIso();
   let navigationStatus = "ok";
+  // True when the failure is the checker's own browser dying, not the site.
+  let checkerFailure = false;
   let finalUrl = site.url;
   let mainStatus = null;
   let title = "";
@@ -280,8 +342,20 @@ async function checkSiteInSession(context, site, userAgent) {
     }
   } catch (error) {
     navigationStatus = "failed";
+    checkerFailure = !browserIsConnected(page) || isCheckerFailureMessage(error.message);
+    let message = `Navigation failed: ${error.message}`;
+    // Before blaming the site, make sure the checker itself is online.
+    if (
+      !checkerFailure &&
+      NETWORK_ERROR_PATTERN.test(error.message) &&
+      !(await checkerIsOnline(context))
+    ) {
+      checkerFailure = true;
+      message = `Navigation failed: checker offline (${error.message})`;
+    }
+
     pageErrors.push({
-      message: `Navigation failed: ${error.message}`,
+      message,
       stack: error.stack || "",
     });
   }
@@ -289,6 +363,17 @@ async function checkSiteInSession(context, site, userAgent) {
   if (navigationStatus === "ok" && config.waitAfterLoadMs > 0) {
     await delay(config.waitAfterLoadMs);
     finalUrl = page.url();
+  }
+
+  // The browser can also die after the page loaded, while we were still
+  // listening for errors. That check is incomplete, so it is redone too.
+  if (navigationStatus === "ok" && !browserIsConnected(page)) {
+    navigationStatus = "failed";
+    checkerFailure = true;
+    pageErrors.push({
+      message: "Navigation failed: checker crashed (browser disconnected during the check)",
+      stack: "",
+    });
   }
 
   await page.close().catch(() => {});
@@ -331,6 +416,7 @@ async function checkSiteInSession(context, site, userAgent) {
     startedAt,
     finishedAt: nowIso(),
     navigationStatus,
+    checkerFailure,
     consoleMessages,
     pageErrors,
     failedRequests,
@@ -341,8 +427,9 @@ async function checkSiteInSession(context, site, userAgent) {
   };
 }
 
-function crashedResult(site, error) {
+function crashedResult(site, error, extra = {}) {
   return {
+    ...extra,
     name: site.name,
     url: site.url,
     finalUrl: site.url,
@@ -353,6 +440,9 @@ function crashedResult(site, error) {
     startedAt: nowIso(),
     finishedAt: nowIso(),
     navigationStatus: "failed",
+    // Anything thrown outside the page load itself (opening a session or a
+    // tab) is the checker failing, never the site.
+    checkerFailure: true,
     consoleMessages: [],
     pageErrors: [
       {
@@ -372,7 +462,7 @@ function crashedResult(site, error) {
 // concurrently, while keeping results in the original site order. A small
 // random delay between navigations avoids a burst pattern that looks like a
 // scraper to bot protection.
-async function runPool(sites, worker, concurrency) {
+async function runPool(sites, worker, concurrency, shouldPause = () => true) {
   const results = new Array(sites.length);
   let nextIndex = 0;
 
@@ -384,7 +474,9 @@ async function runPool(sites, worker, concurrency) {
         return;
       }
 
-      await delay(250 + Math.floor(Math.random() * 1750));
+      if (shouldPause()) {
+        await delay(250 + Math.floor(Math.random() * 1750));
+      }
       results[index] = await worker(sites[index]);
     }
   }
@@ -394,18 +486,259 @@ async function runPool(sites, worker, concurrency) {
   return results;
 }
 
-async function loadPreviousReport() {
+// How many earlier reports to look back through for a site's last real check.
+const PREVIOUS_REPORTS_TO_READ = 10;
+
+// Earlier reports, newest first.
+async function loadPreviousReports() {
+  const reports = [];
   try {
     const entries = await fs.readdir(config.outputDir);
-    const reportFiles = entries.filter((name) => /^console-report-.*\.json$/.test(name)).sort();
-    if (reportFiles.length === 0) {
-      return null;
+    const reportFiles = entries
+      .filter((name) => /^console-report-.*\.json$/.test(name))
+      .sort()
+      .reverse()
+      .slice(0, PREVIOUS_REPORTS_TO_READ);
+
+    for (const name of reportFiles) {
+      try {
+        reports.push(JSON.parse(await fs.readFile(path.join(config.outputDir, name), "utf8")));
+      } catch {
+        // An unreadable report is skipped, not fatal.
+      }
+    }
+  } catch {
+    // No reports folder yet.
+  }
+
+  return reports;
+}
+
+const execFileAsync = require("node:util").promisify(require("node:child_process").execFile);
+
+function launchOnce() {
+  return puppeteer.launch({
+    headless: config.headless,
+    userDataDir: config.userDataDir,
+    args: [
+      "--disable-blink-features=AutomationControlled",
+      "--no-first-run",
+      "--no-default-browser-check",
+    ],
+  });
+}
+
+// A Chrome that was killed leaves its lock in the profile folder, and a
+// Chrome orphaned by an earlier crashed run can still be holding it. Either
+// stops the next launch with "browser is already running". Clears the lock
+// when its owner is dead, and stops the owner when it is a leftover Chrome on
+// this same profile that no running check owns. Returns true when it is worth
+// launching again.
+async function releaseStaleProfileLock() {
+  const profileDir = path.resolve(config.userDataDir);
+  const lockPath = path.join(profileDir, "SingletonLock");
+  let pid = null;
+  try {
+    pid = Number((await fs.readlink(lockPath)).split("-").pop());
+  } catch {
+    return false;
+  }
+
+  let owner = "";
+  if (Number.isInteger(pid) && pid > 0) {
+    try {
+      const { stdout } = await execFileAsync("ps", ["-o", "ppid=,command=", "-p", String(pid)]);
+      owner = stdout.trim();
+    } catch {
+      owner = "";
+    }
+  }
+
+  if (owner) {
+    const parentPid = Number(owner.split(/\s+/)[0]);
+    const usesThisProfile = owner.includes(profileDir);
+    const orphaned = parentPid === 1 || parentPid === process.pid;
+    if (!usesThisProfile || !orphaned) {
+      // Another check really is running on this profile. Leave it alone.
+      return !usesThisProfile;
     }
 
-    const latest = path.join(config.outputDir, reportFiles[reportFiles.length - 1]);
-    return JSON.parse(await fs.readFile(latest, "utf8"));
-  } catch {
-    return null;
+    try {
+      process.kill(pid, "SIGKILL");
+    } catch {
+      // Already gone.
+    }
+    await delay(1000);
+  }
+
+  for (const name of ["SingletonLock", "SingletonSocket", "SingletonCookie"]) {
+    await fs.unlink(path.join(profileDir, name)).catch(() => {});
+  }
+  return true;
+}
+
+async function launchBrowser() {
+  try {
+    return await launchOnce();
+  } catch (error) {
+    if (!/already running/i.test(error.message) || !(await releaseStaleProfileLock())) {
+      throw error;
+    }
+
+    return launchOnce();
+  }
+}
+
+// Rejects if the promise has not settled in time. A call into a browser that
+// has died can otherwise wait forever, and with nothing else pending Node
+// then exits quietly with no report and no alert.
+function withTimeout(promise, ms, label) {
+  let timer;
+  const timeout = new Promise((_, reject) => {
+    timer = setTimeout(() => reject(new Error(`${label} timed out after ${Math.round(ms / 1000)}s`)), ms);
+  });
+  return Promise.race([promise, timeout]).finally(() => clearTimeout(timer));
+}
+
+// Checks every site, then re-checks in a fresh browser any site whose check
+// failed because the browser itself died. One Chrome crash used to mark every
+// remaining site as "didn't load at all". Sites that still can't be checked
+// after the retries are reported as unchecked, never as down.
+async function runChecks(sites, options = {}) {
+  const launch = options.launch || launchBrowser;
+  const retries = options.retries ?? config.checkerRetries;
+  const retryDelayMs = options.retryDelayMs ?? config.checkerRetryDelayMs;
+  const siteTimeoutMs = options.siteTimeoutMs ?? config.siteTimeoutMs;
+  const results = new Array(sites.length);
+
+  // Opens one browser and checks the given sites in it.
+  const runRound = async (round, entries) => {
+    const store = (entry, result) => {
+      const previous = results[entry.index];
+      const stored = { ...result, attempts: round };
+      // A site that would not load is opened a second time before anyone is
+      // told it is down: one timeout or network blip is not an outage.
+      if (isSiteDown(result) && previous && isSiteDown(previous)) {
+        stored.downConfirmed = true;
+      }
+      results[entry.index] = stored;
+    };
+
+    let browser;
+    try {
+      browser = await withTimeout(launch(), 90000, "Starting the browser");
+      const activeBrowser = browser;
+      let disconnectedAt = 0;
+      // Resolves shortly after the browser goes away. Puppeteer normally
+      // rejects whatever was in flight, but not always, so every check is
+      // also raced against this.
+      const browserGone = new Promise((resolve) => {
+        activeBrowser.once("disconnected", () => {
+          disconnectedAt = Date.now();
+          setTimeout(resolve, 2000);
+        });
+      });
+
+      if (options.onRound) {
+        await options.onRound({ round, browser, pending: entries });
+      }
+
+      const userAgent = (
+        await withTimeout(browser.userAgent(), 30000, "Reading the browser version")
+      ).replace("HeadlessChrome", "Chrome");
+
+      const checkOne = async (site) => {
+        if (disconnectedAt > 0 || !activeBrowser.connected) {
+          return crashedResult(site, new Error("browser disconnected before this site was opened"));
+        }
+
+        try {
+          return await Promise.race([
+            withTimeout(checkSite(activeBrowser, site, userAgent), siteTimeoutMs, "The check"),
+            browserGone.then(() => {
+              throw new Error("browser disconnected during the check");
+            }),
+          ]);
+        } catch (error) {
+          // A check that ran out of time with the browser still alive may be
+          // the page freezing the tab, so it is kept apart from a crash.
+          const timedOut = /^The check timed out/.test(error.message) && activeBrowser.connected;
+          return crashedResult(site, error, timedOut ? { checkTimedOut: true } : {});
+        }
+      };
+
+      const roundResults = await runPool(
+        entries.map((entry) => entry.site),
+        checkOne,
+        config.concurrency,
+        () => disconnectedAt === 0,
+      );
+      entries.forEach((entry, position) => store(entry, roundResults[position]));
+    } catch (error) {
+      // The browser would not start or died before any site was opened.
+      console.log(`The checker's browser could not be used: ${error.message}`);
+      entries.forEach((entry) => store(entry, crashedResult(entry.site, error)));
+    } finally {
+      if (browser) {
+        await closeBrowser(browser);
+      }
+    }
+  };
+
+  const needsAnotherGo = (entry) => {
+    const result = results[entry.index];
+    if (result.checkTimedOut) {
+      // Each attempt can take the full time limit, so only one more.
+      return result.attempts < 2;
+    }
+
+    return result.checkerFailure || isUnconfirmedDown(result);
+  };
+
+  const all = sites.map((site, index) => ({ site, index }));
+  let pending = all;
+  let round = 0;
+  while (pending.length > 0 && round < retries + 1) {
+    round += 1;
+    if (round > 1) {
+      console.log(
+        `${pending.length} site(s) could not be checked or did not load. Re-checking them in a fresh browser (attempt ${round} of ${retries + 1}).`,
+      );
+      await delay(retryDelayMs);
+    }
+
+    await runRound(round, pending);
+    pending = pending.filter(needsAnotherGo);
+  }
+
+  // Whatever the retry budget, nothing is reported as down on the strength of
+  // a single failed load.
+  const unconfirmed = all.filter((entry) => isUnconfirmedDown(results[entry.index]));
+  if (unconfirmed.length > 0) {
+    console.log(`${unconfirmed.length} site(s) did not load. Opening them once more to confirm.`);
+    await delay(retryDelayMs);
+    await runRound(round + 1, unconfirmed);
+  }
+
+  return results;
+}
+
+function isUnconfirmedDown(result) {
+  return isSiteDown(result) && !result.downConfirmed;
+}
+
+function isSiteDown(result) {
+  return result.navigationStatus === "failed" && !result.checkerFailure;
+}
+
+// A browser that has already died can leave close() waiting, so don't let it
+// hold up the retry or the report.
+async function closeBrowser(browser) {
+  const child = browser.process();
+  await withTimeout(browser.close(), 10000, "Closing the browser").catch(() => {});
+  if (child && child.exitCode === null && child.signalCode === null) {
+    child.kill("SIGKILL");
+    await delay(500);
   }
 }
 
@@ -441,6 +774,8 @@ function statusLabel(analysis) {
   switch (analysis.status) {
     case "down":
       return "DOWN";
+    case "unchecked":
+      return "NOT CHECKED";
     case "blocked":
       return "BLOCKED";
     case "errors":
@@ -493,6 +828,12 @@ function printSummary(results, reportPath) {
       console.log(`  ${analysis.downReason}`);
     }
 
+    if (analysis.status === "unchecked") {
+      console.log(
+        `  Not checked after ${result.attempts || 1} attempt(s). The checker failed, not necessarily the site: ${analysis.downReason}`,
+      );
+    }
+
     for (const issue of analysis.resourceIssues) {
       console.log(`  - ${issue.url} → ${issue.detail}${issue.isNew ? " [new]" : ""}`);
     }
@@ -518,7 +859,18 @@ function printSummary(results, reportPath) {
   console.log(`Full JSON report: ${reportPath}`);
 }
 
+let runFinished = false;
+
 async function main() {
+  // If Node runs out of work before the report is written (a browser call
+  // that never returns), say so and fail, instead of exiting 0 in silence.
+  process.on("exit", (code) => {
+    if (!runFinished && code === 0) {
+      console.error("Bot run ended early without writing a report. The checker failed; run it again.");
+      process.exitCode = 3;
+    }
+  });
+
   const injectTestAlert = await consumeTestAlertMarker();
 
   let sites = config.sites;
@@ -533,66 +885,62 @@ async function main() {
 
   if (sites.length === 0) {
     console.log("No sites to check.");
+    runFinished = true;
     return;
   }
 
-  const previousReport = await loadPreviousReport();
+  const previousReports = await loadPreviousReports();
+  const results = await runChecks(sites);
 
-  const browser = await puppeteer.launch({
-    headless: config.headless,
-    userDataDir: config.userDataDir,
-    args: [
-      "--disable-blink-features=AutomationControlled",
-      "--no-first-run",
-      "--no-default-browser-check",
-    ],
-  });
+  if (injectTestAlert && results.length > 0) {
+    results[0].consoleMessages.unshift({
+      type: "error",
+      text: "Synthetic test console error generated for cron/Slack verification.",
+      location: "console-error-bot:test-alert",
+    });
+    results[0].consoleErrorCount += 1;
+  }
 
-  try {
-    const userAgent = (await browser.userAgent()).replace("HeadlessChrome", "Chrome");
+  const previousFingerprints = buildPreviousFingerprints(previousReports);
+  for (const result of results) {
+    result.analysis = classifyResult(result, config.noisePatterns);
+    markNewIssues(result, result.analysis, previousFingerprints);
+  }
 
-    const results = await runPool(
-      sites,
-      (site) => checkSite(browser, site, userAgent).catch((error) => crashedResult(site, error)),
-      config.concurrency,
-    );
+  const reportPath = await writeReport(results);
+  await pruneOldReports();
+  printSummary(results, reportPath);
 
-    if (injectTestAlert && results.length > 0) {
-      results[0].consoleMessages.unshift({
-        type: "error",
-        text: "Synthetic test console error generated for cron/Slack verification.",
-        location: "console-error-bot:test-alert",
-      });
-      results[0].consoleErrorCount += 1;
-    }
+  const failing = results.filter((result) => ["down", "errors"].includes(result.analysis.status));
+  const unchecked = results.filter((result) => result.analysis.status === "unchecked");
 
-    const previousFingerprints = buildPreviousFingerprints(previousReport);
-    for (const result of results) {
-      result.analysis = classifyResult(result, config.noisePatterns);
-      markNewIssues(result, result.analysis, previousFingerprints);
-    }
+  // Sites the checker could not check are reported too: a silent bot failure
+  // would look the same as a clean run.
+  if ((failing.length > 0 || unchecked.length > 0) && config.slack.enabled) {
+    await sendMessageToConfiguredChannel(buildAlertMessage(results, reportPath));
+    console.log("Slack alert sent.");
+  }
 
-    const reportPath = await writeReport(results);
-    await pruneOldReports();
-    printSummary(results, reportPath);
+  runFinished = true;
 
-    const failing = results.filter((result) =>
-      ["down", "errors"].includes(result.analysis.status),
-    );
-
-    if (failing.length > 0 && config.slack.enabled) {
-      await sendMessageToConfiguredChannel(buildAlertMessage(results, reportPath));
-      console.log("Slack alert sent.");
-    }
-
-    process.exitCode = failing.length > 0 ? 1 : 0;
-  } finally {
-    await browser.close();
+  // 1 = a site needs attention, 2 = some sites could not be checked,
+  // 3 = the run itself failed (see below).
+  if (failing.length > 0) {
+    process.exitCode = 1;
+  } else if (unchecked.length > 0) {
+    process.exitCode = 2;
+  } else {
+    process.exitCode = 0;
   }
 }
 
-main().catch((error) => {
-  console.error("Bot run failed.");
-  console.error(error);
-  process.exitCode = 1;
-});
+if (require.main === module) {
+  main().catch((error) => {
+    console.error("Bot run failed.");
+    console.error(error);
+    runFinished = true;
+    process.exitCode = 3;
+  });
+}
+
+module.exports = { runChecks };

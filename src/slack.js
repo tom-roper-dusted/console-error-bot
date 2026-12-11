@@ -147,17 +147,29 @@ function buildAlertMessage(results, reportPath) {
     ["down", "errors"].includes(result.analysis.status),
   );
   const blocked = results.filter((result) => result.analysis.status === "blocked");
-  const healthyCount = results.length - failing.length - blocked.length;
+  // Sites the checker's own browser failed on, even after retrying. Not a
+  // site fault, so they are listed apart from the sites that need attention.
+  const unchecked = results.filter((result) => result.analysis.status === "unchecked");
+  const healthyCount = results.length - failing.length - blocked.length - unchecked.length;
   const noiseCount = results.reduce((total, result) => total + result.analysis.noiseCount, 0);
   const newIssueCount = failing.filter((result) => result.analysis.hasNewIssues).length;
   const runTime = formatRunTime(new Date());
 
-  const headerText = `🚨 Website check: ${failing.length} site${failing.length === 1 ? "" : "s"} need${failing.length === 1 ? "s" : ""} attention`;
+  const headerText =
+    failing.length === 0 && unchecked.length > 0
+      ? `⚠️ Website check incomplete: ${unchecked.length} site${unchecked.length === 1 ? "" : "s"} could not be checked`
+      : `🚨 Website check: ${failing.length} site${failing.length === 1 ? "" : "s"} need${failing.length === 1 ? "s" : ""} attention`;
 
+  const checkedCount = results.length - unchecked.length;
   const contextParts = [
-    `Checked ${results.length} sites at ${runTime}`,
+    unchecked.length > 0
+      ? `Checked ${checkedCount} of ${results.length} sites at ${runTime}`
+      : `Checked ${results.length} sites at ${runTime}`,
     `${healthyCount} healthy ✅`,
   ];
+  if (unchecked.length > 0) {
+    contextParts.push(`${unchecked.length} not checked ⚠️`);
+  }
   if (newIssueCount > 0) {
     contextParts.push(`${newIssueCount} with new issues 🆕`);
   }
@@ -239,6 +251,57 @@ function buildAlertMessage(results, reportPath) {
       },
     });
     textLines.push(`Couldn't check (bot protection): ${names}`);
+  }
+
+  // Two different stories: the checker broke (crash, no internet), or one
+  // check never finished, which can be the page itself freezing the browser.
+  const timedOut = unchecked.filter((result) => result.checkTimedOut);
+  const checkerBroke = unchecked.filter((result) => !result.checkTimedOut);
+  const reasonsFor = (group) =>
+    [
+      ...new Set(
+        group.map((result) =>
+          (result.analysis.downReason || "unknown").replace(/^Navigation failed:\s*/, ""),
+        ),
+      ),
+    ]
+      .slice(0, 3)
+      .map((reason) => `• Checker error: ${truncate(reason, 200)}`)
+      .join("\n");
+  const attemptsFor = (group) => {
+    const attempts = Math.max(...group.map((result) => result.attempts || 1));
+    return `${attempts} attempt${attempts === 1 ? "" : "s"}`;
+  };
+  const addUncheckedSection = (group, explanation, plainText) => {
+    const names = group.map((result) => result.name).join(", ");
+    blocks.push({
+      type: "section",
+      text: {
+        type: "mrkdwn",
+        text: `⚠️ *Not checked:* ${truncate(names, 2400)} — ${explanation}`,
+      },
+    });
+    blocks.push({
+      type: "context",
+      elements: [{ type: "mrkdwn", text: `*For the devs:*\n${reasonsFor(group)}` }],
+    });
+    textLines.push(`${plainText}: ${names}`);
+  };
+
+  if (checkerBroke.length > 0) {
+    addUncheckedSection(
+      checkerBroke,
+      `the checker itself failed (${attemptsFor(checkerBroke)}): its browser crashed or was closed, or it lost its internet connection. This is a problem with the bot, not a finding about these sites. Run the check again.`,
+      "Not checked (the checker failed, not the sites)",
+    );
+  }
+
+  if (timedOut.length > 0) {
+    addUncheckedSection(
+      timedOut,
+      `the check did not finish in time (${attemptsFor(timedOut)}). Either the bot stalled or the page is freezing the browser. Open the site by hand to see which.`,
+      "Not checked (the check did not finish)",
+    );
   }
 
   const footerParts = ["🆕 = not seen on the previous check"];
